@@ -119,9 +119,9 @@ export function ResultsList({
                 </div>
 
                 <div className={styles.actions}>
-                  <Link className={styles.detailLink} href={`/locations/${item.location.slug}`}>店舗詳細を見る <span aria-hidden="true">→</span></Link>
-                  <Link href={buildProgramPath(item.program.slug)}>{item.program.name}の一覧</Link>
-                  {areaName ? <Link href={buildAreaProgramPath(areaName, item.program.slug)}>{areaName}の{item.program.name}</Link> : null}
+                  <Link prefetch={false} className={styles.detailLink} href={`/locations/${item.location.slug}`}>店舗詳細を見る <span aria-hidden="true">→</span></Link>
+                  <Link prefetch={false} href={buildProgramPath(item.program.slug)}>{item.program.name}の一覧</Link>
+                  {areaName ? <Link prefetch={false} href={buildAreaProgramPath(areaName, item.program.slug)}>{areaName}の{item.program.name}</Link> : null}
                 </div>
 
                 {debugEnabled && normalizedQuery ? (
@@ -143,18 +143,18 @@ export function ResultsList({
 
       {totalPages > 1 ? (
         <nav className={styles.pagination} aria-label="検索結果のページ">
-          {safeCurrentPage > 1 ? <Link href={buildPageHref(searchParams, safeCurrentPage - 1)}>前へ</Link> : <span aria-disabled="true">前へ</span>}
+          {safeCurrentPage > 1 ? <Link prefetch={false} href={buildPageHref(searchParams, safeCurrentPage - 1)}>前へ</Link> : <span aria-disabled="true">前へ</span>}
           <div>
             {pageCandidates.map((page, index) => (
               <span key={page} className={styles.pageItem}>
                 {index > 0 && page - pageCandidates[index - 1] > 1 ? <i>…</i> : null}
                 {page === safeCurrentPage
                   ? <span aria-current="page" className={styles.current}>{page}</span>
-                  : <Link href={buildPageHref(searchParams, page)}>{page}</Link>}
+                  : <Link prefetch={false} href={buildPageHref(searchParams, page)}>{page}</Link>}
               </span>
             ))}
           </div>
-          {safeCurrentPage < totalPages ? <Link href={buildPageHref(searchParams, safeCurrentPage + 1)}>次へ</Link> : <span aria-disabled="true">次へ</span>}
+          {safeCurrentPage < totalPages ? <Link prefetch={false} href={buildPageHref(searchParams, safeCurrentPage + 1)}>次へ</Link> : <span aria-disabled="true">次へ</span>}
         </nav>
       ) : null}
     </section>

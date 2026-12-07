@@ -18,7 +18,7 @@ import { buildCanonicalPath, buildProgramPath, siteDescription, siteName } from 
 
 import styles from "./home.module.css";
 
-export const revalidate = 900;
+export const revalidate = 86400;
 
 const featuredBrandLimits: Array<[ProgramBrand, number]> = [
   ["Les Mills", 3], ["Radical Fitness", 2], ["MOSSA", 1], ["ZUMBA", 1], ["BAILA BAILA", 1],

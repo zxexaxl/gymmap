@@ -26,7 +26,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
   const filters = normalizeSearchFilters(resolvedSearchParams);
   const rawPage = Array.isArray(resolvedSearchParams.page) ? resolvedSearchParams.page[0] : resolvedSearchParams.page;
   const parsedPage = Number.parseInt(rawPage ?? "1", 10);
-  const currentPage = Number.isFinite(parsedPage) && parsedPage > 0 ? parsedPage : 1;
+  const currentPage = Number.isSafeInteger(parsedPage) && parsedPage > 0 && parsedPage <= 10000 ? parsedPage : 1;
   const debugEnabled = resolvedSearchParams.debug === "1";
   const hasActiveFilters = Object.values(filters).some(Boolean);
   const [brands, locations, resultPage] = await Promise.all([
@@ -114,7 +114,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
         query={filters.q}
         debugEnabled={debugEnabled}
         currentPage={resultPage.currentPage}
-        searchParams={resolvedSearchParams}
+        searchParams={{ ...filters, ...(debugEnabled ? { debug: "1" } : {}) }}
       />
     </div>
   );

@@ -8,7 +8,12 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/admin/"],
+        disallow: ["/admin/", "/api/"],
+      },
+      {
+        // Keep search-engine indexing available; opt out of training crawlers.
+        userAgent: ["GPTBot", "ClaudeBot", "CCBot", "Google-Extended", "Bytespider", "meta-externalagent", "Amazonbot"],
+        disallow: "/",
       },
     ],
     sitemap: `${getSiteUrl()}/sitemap.xml`,

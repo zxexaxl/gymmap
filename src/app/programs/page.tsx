@@ -8,7 +8,7 @@ import { buildBreadcrumbJsonLd, buildCollectionPageJsonLd } from "@/lib/structur
 
 import styles from "./program-catalog.module.css";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
   title: "レッスンプログラム一覧",
@@ -82,6 +82,7 @@ export default async function ProgramCatalogPage() {
               <article className={styles.card} key={item.canonicalProgramName}>
                 <Link
                   href={buildProgramPath(item.slug)}
+                  prefetch={false}
                   aria-label={`${item.displayName}を受けられるジムを見る（${item.facilityCount}店舗）`}
                 >
                   <span className={styles.brand}>{item.programBrand ?? "スタンダード"}</span>

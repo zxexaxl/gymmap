@@ -30,7 +30,7 @@ export async function generateStaticParams() {
 // Every public location URL is included in the deployment sitemap. Reject
 // arbitrary slugs at the router so crawlers cannot trigger on-demand ISR.
 export const dynamicParams = false;
-export const revalidate = 86400;
+export const revalidate = 604800;
 
 export async function generateMetadata({ params }: LocationPageProps): Promise<Metadata> {
   const { slug } = await params;
@@ -171,7 +171,7 @@ export default async function LocationPage({ params }: LocationPageProps) {
     <div className={`page-stack ${styles.page}`}>
       <JsonLd data={[locationJsonLd, breadcrumbJsonLd]} />
       <nav className={styles.breadcrumb} aria-label="パンくずリスト">
-        <Link href="/search">レッスン検索</Link>
+        <Link prefetch={false} href="/search">レッスン検索</Link>
         <span aria-hidden="true">/</span>
         <span aria-current="page">店舗詳細</span>
       </nav>
@@ -179,7 +179,7 @@ export default async function LocationPage({ params }: LocationPageProps) {
       <CardSurface as="section" className={styles.hero}>
         <div className={styles.heroMain}>
           <div className={styles.identity}>
-            <Link className={styles.brandLink} href={brandSearchPath}>
+            <Link prefetch={false} className={styles.brandLink} href={brandSearchPath}>
               {brand.name}
             </Link>
             <h1>
@@ -221,7 +221,7 @@ export default async function LocationPage({ params }: LocationPageProps) {
           <Link className={styles.primaryAction} href={hasSchedules ? "#location-schedule" : "/search"}>
             {hasSchedules ? "週間スケジュールを見る" : "レッスンを探す"}
           </Link>
-          <Link href="/search">検索に戻る</Link>
+          <Link prefetch={false} href="/search">検索に戻る</Link>
           <a href={googleMapsUrl} target="_blank" rel="noreferrer">
             Google Mapsで見る ↗
           </a>

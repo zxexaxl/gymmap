@@ -78,7 +78,7 @@ export async function generateStaticParams() {
 }
 
 export const dynamicParams = false;
-export const revalidate = 86400;
+export const revalidate = 604800;
 
 export async function generateMetadata({ params }: ProgramLandingPageProps): Promise<Metadata> {
   const { slug } = await params;
@@ -245,7 +245,7 @@ export default async function ProgramLandingPage({ params }: ProgramLandingPageP
               {page.supportsFavorites ? (
                 <FavoriteProgramButton id={page.program.id} slug={page.program.slug} name={page.program.name} />
               ) : null}
-              <Link href={buildProgramSearchPath(page.program.name)}>条件を追加して検索</Link>
+              <Link prefetch={false} href={buildProgramSearchPath(page.program.name)}>条件を追加して検索</Link>
             </div>
           </div>
           <dl className={styles.stats} aria-label="掲載状況">
@@ -271,7 +271,7 @@ export default async function ProgramLandingPage({ params }: ProgramLandingPageP
           <div className={styles.brandLinks} aria-label="掲載ブランド">
             <span>掲載ブランド</span>
             {page.brandNames.map((brandName) => (
-              <Link href={buildBrandSearchPath(brandName)} key={brandName}>
+              <Link prefetch={false} href={buildBrandSearchPath(brandName)} key={brandName}>
                 {brandName}
               </Link>
             ))}
@@ -285,7 +285,7 @@ export default async function ProgramLandingPage({ params }: ProgramLandingPageP
             <p>開催店舗</p>
             <h2 id="program-locations-heading">{page.program.name}が受けられるジム</h2>
           </div>
-          <Link href={buildProgramSearchPath(page.program.name)}>全{page.locationCount}店舗を検索</Link>
+          <Link prefetch={false} href={buildProgramSearchPath(page.program.name)}>全{page.locationCount}店舗を検索</Link>
         </div>
         <div className={styles.locationList}>
           {featuredLocations.map(({ locationId, first, schedules }) => (
@@ -329,7 +329,7 @@ export default async function ProgramLandingPage({ params }: ProgramLandingPageP
           <h3>曜日</h3>
           <div className={styles.filterLinks}>
             {weekdaySummaries.map(({ weekday, count }) => (
-              <Link href={buildProgramSearchPath(page.program.name, { weekday })} key={weekday}>
+              <Link prefetch={false} href={buildProgramSearchPath(page.program.name, { weekday })} key={weekday}>
                 {formatWeekday(weekday)} <span>{count}件</span>
               </Link>
             ))}
@@ -339,7 +339,7 @@ export default async function ProgramLandingPage({ params }: ProgramLandingPageP
           <h3>開始時間帯</h3>
           <div className={styles.filterLinks}>
             {timeRangeSummaries.map(({ value, label, count }) => (
-              <Link href={buildProgramSearchPath(page.program.name, { timeRange: value })} key={value}>
+              <Link prefetch={false} href={buildProgramSearchPath(page.program.name, { timeRange: value })} key={value}>
                 {label} <span>{count}件</span>
               </Link>
             ))}

@@ -68,6 +68,7 @@ export function FeaturedProgramTabs({ tabs }: { tabs: FeaturedProgramTab[] }) {
             <article className={`program-card ${item.kind === "shortcut" ? "is-search-shortcut" : ""}`} key={`${item.kind}-${item.name}`}>
               <Link
                 className="program-card-link"
+                prefetch={false}
                 href={item.kind === "program" ? buildProgramPath(item.slug) : `/search?q=${encodeURIComponent(item.query)}`}
               >
                 <span className="program-card-brand">{item.brand}</span>

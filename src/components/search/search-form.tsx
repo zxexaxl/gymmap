@@ -33,7 +33,7 @@ export function SearchForm({
   const initialAreaValue = initialValues.area || getStructuredAreaLabel(initialPrefecture, initialMunicipality);
 
   return (
-    <Form className={`${styles.form} ${variant === "hero" ? styles.hero : styles.default}`} action={action}>
+    <Form className={`${styles.form} ${variant === "hero" ? styles.hero : styles.default}`} prefetch={false} action={action}>
       {variant === "hero" ? (
         <div className={styles.heading}>
           <p>レッスン検索</p>
