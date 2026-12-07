@@ -1,0 +1,48 @@
+name: Resource budget validation
+
+on:
+  push:
+    branches:
+      - fix/hobby-resource-budget-20261207
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Unit and regression tests
+        run: npm test
+      - name: TypeScript check
+        if: ${{ !cancelled() }}
+        run: npm run typecheck
+      - name: Lint
+        if: ${{ !cancelled() }}
+        run: npm run lint
+  build-without-production-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      # Deliberately skip the prebuild sitemap generator, which requires Supabase.
+      # This checks compilation only, not real-data prerendering or production ISR.
+      - name: Next.js compilation without production data
+        run: npm exec -- next build

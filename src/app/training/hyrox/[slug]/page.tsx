@@ -25,7 +25,7 @@ const loadHyroxLocation = cache(async (slug: string) => {
   return data.locations.find((location) => location.slug === slug) ?? null;
 });
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export async function generateMetadata({ params }: HyroxDetailPageProps): Promise<Metadata> {
   const { slug } = await params;

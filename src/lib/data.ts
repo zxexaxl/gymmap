@@ -88,7 +88,8 @@ const weekdaySortOrder: Record<ClassSchedule["weekday"], number> = {
 
 const trackedSearchMarkers = ["oimachi", "大井町", "bodypump", "bodycombat"];
 const staticProgramLandingPageLimit = 48;
-const sharedDataRevalidateSeconds = 60 * 60;
+// Refresh explicitly after successful data publication; retain a daily safety TTL.
+const sharedDataRevalidateSeconds = 24 * 60 * 60;
 const seoProgramNameSet = new Set([
   ...programMaster.map((entry) => entry.canonicalProgramName),
   ...supplementalLandingProgramNames,

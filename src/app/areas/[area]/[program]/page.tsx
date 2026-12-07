@@ -50,7 +50,7 @@ export async function generateStaticParams(): Promise<AreaProgramStaticParam[]> 
 // router-level 404 instead of invoking Supabase on every crawler request.
 export const dynamic = "force-static";
 export const dynamicParams = false;
-export const revalidate = 86400;
+export const revalidate = 604800;
 
 export async function generateMetadata({ params }: AreaProgramPageProps): Promise<Metadata> {
   const { area, program } = await params;
@@ -182,7 +182,7 @@ export default async function AreaProgramPage({ params }: AreaProgramPageProps) 
           <FreshnessIndicator status="neutral" label={`スケジュール確認 ${formatDate(latestScheduleUpdatedAt)}`} />
           <div className={styles.actions}>
             <FavoriteProgramButton id={page.program.id} slug={page.program.slug} name={page.program.name} compact />
-            <Link className={styles.primaryAction} href={`/search?q=${encodeURIComponent(page.program.name)}&area=${encodeURIComponent(page.areaName)}`}>
+            <Link prefetch={false} className={styles.primaryAction} href={`/search?q=${encodeURIComponent(page.program.name)}&area=${encodeURIComponent(page.areaName)}`}>
               この条件で検索する
             </Link>
             <Link href={programPath}>{page.program.name}の全国一覧</Link>
