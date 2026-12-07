@@ -1,0 +1,82 @@
+name: HYROX durable freshness monitor
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [fix/hyrox-expiry-recovery-20261207]
+  schedule:
+    - cron: "17 2 * * 2"
+
+permissions:
+  contents: read
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL }}
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - id: monitor
+        continue-on-error: true
+        run: npm run hyrox:monitor -- --ci --output-dir=.artifacts/hyrox-monitoring
+      - id: enrichment
+        continue-on-error: true
+        run: npm run hyrox:monitor:enrichment -- --ci --output-dir=.artifacts/hyrox-enrichment-monitoring
+      - id: raw
+        continue-on-error: true
+        run: npm run hyrox:monitor:raw -- --ci --output-dir=.artifacts/hyrox-raw-fact-monitoring
+      - name: Add run summary
+        if: always()
+        run: |
+          if [ -f .artifacts/hyrox-monitoring/hyrox-freshness-monitor-latest.md ]; then
+            cat .artifacts/hyrox-monitoring/hyrox-freshness-monitor-latest.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "HYROX monitor did not produce a report." >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ -f .artifacts/hyrox-enrichment-monitoring/hyrox-enrichment-freshness-monitor-latest.md ]; then
+            cat .artifacts/hyrox-enrichment-monitoring/hyrox-enrichment-freshness-monitor-latest.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "HYROX enrichment monitor did not produce a report." >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ -f .artifacts/hyrox-raw-fact-monitoring/hyrox-raw-fact-freshness-monitor-latest.md ]; then
+            cat .artifacts/hyrox-raw-fact-monitoring/hyrox-raw-fact-freshness-monitor-latest.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "HYROX raw fact monitor did not produce a report." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Upload monitor report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hyrox-freshness-monitor-${{ github.run_id }}
+          path: .artifacts/hyrox-monitoring/
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Upload enrichment monitor report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hyrox-enrichment-freshness-monitor-${{ github.run_id }}
+          path: .artifacts/hyrox-enrichment-monitoring/
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Upload raw fact monitor report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hyrox-raw-fact-monitor-${{ github.run_id }}
+          path: .artifacts/hyrox-raw-fact-monitoring/
+          if-no-files-found: warn
+          retention-days: 90
+      - name: Enforce attention policy
+        if: steps.monitor.outcome == 'failure' || steps.enrichment.outcome == 'failure' || steps.raw.outcome == 'failure'
+        run: exit 1

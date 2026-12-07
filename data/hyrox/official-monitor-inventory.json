@@ -1,0 +1,2140 @@
+{
+  "schemaVersion": 1,
+  "monitoredCount": 82,
+  "checkedAt": "2026-12-07T05:27:34.264259Z",
+  "source": "Reviewed production pre-recovery snapshot; historical timestamps, not proof of current publication. Brand name absent in source snapshot.",
+  "records": [
+    {
+      "hgyId": "HGY_0PfI4t6UgVADRV7RfgXX48PR8",
+      "locationId": "cc8f2cee-62bd-4756-abfd-5f1b27a9c9d4",
+      "baseline": {
+        "locationId": "cc8f2cee-62bd-4756-abfd-5f1b27a9c9d4",
+        "locationSlug": "yoshiyuki-hirano-5770002",
+        "locationName": "Yoshiyuki Hirano 善之 平野",
+        "brandName": "",
+        "hgyId": "HGY_0PfI4t6UgVADRV7RfgXX48PR8",
+        "address": "577-0002, osaka, higashiosakashi, 1-3-25, inadauemachi",
+        "postalCode": "5770002",
+        "prefecture": "大阪府",
+        "city": "東大阪市",
+        "latitude": 34.692082,
+        "longitude": 135.581847,
+        "officialUrl": "https://www.field-gym.com/higashiosaka/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_1kQTLdyeblDc6Nbt13qiH5oib",
+      "locationId": "c629c669-807e-4467-b638-cb1f97df8975",
+      "baseline": {
+        "locationId": "c629c669-807e-4467-b638-cb1f97df8975",
+        "locationSlug": "restore-base-2310806",
+        "locationName": "RESTORE BASE",
+        "brandName": "",
+        "hgyId": "HGY_1kQTLdyeblDc6Nbt13qiH5oib",
+        "address": "2310806, Yokohama, Naka-ward honmoku 2-325",
+        "postalCode": "2310806",
+        "prefecture": "神奈川県",
+        "city": "横浜市中区",
+        "latitude": 35.429976,
+        "longitude": 139.661192,
+        "officialUrl": "https://restorebase.jp/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_4GF2DeDJoIzNRU4jn9scAv65V",
+      "locationId": "33bc8540-aca5-4aca-9921-c3f14dd8d067",
+      "baseline": {
+        "locationId": "33bc8540-aca5-4aca-9921-c3f14dd8d067",
+        "locationSlug": "club-360-1060046",
+        "locationName": "CLUB 360",
+        "brandName": "",
+        "hgyId": "HGY_4GF2DeDJoIzNRU4jn9scAv65V",
+        "address": "106-0046, Minato City, Vort Building B1",
+        "postalCode": "1060046",
+        "prefecture": "東京都",
+        "city": "港区",
+        "latitude": 35.658026,
+        "longitude": 139.727543,
+        "officialUrl": "https://www.club360.jp/hyrox",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_4wRU1wOwpCjXj6RwKZq46kVfA",
+      "locationId": "97215ab3-37fc-49a1-9d63-e02d730e87b7",
+      "baseline": {
+        "locationId": "97215ab3-37fc-49a1-9d63-e02d730e87b7",
+        "locationSlug": "ubx-1520004",
+        "locationName": "UBX 学芸大学",
+        "brandName": "",
+        "hgyId": "HGY_4wRU1wOwpCjXj6RwKZq46kVfA",
+        "address": "1520004, Meguro-ku, Tokyo, Mansion Takaban BF, 2-4-7 Takaban",
+        "postalCode": "1520004",
+        "prefecture": "東京都",
+        "city": "目黒区",
+        "latitude": 35.628815,
+        "longitude": 139.689421,
+        "officialUrl": "https://www.provanet.co.jp/business/ubx/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_6lR3pcwsQaSGSlsQTdrNrO1jc",
+      "locationId": "53fb0bd7-5dde-4936-99e5-812fef6928de",
+      "baseline": {
+        "locationId": "53fb0bd7-5dde-4936-99e5-812fef6928de",
+        "locationSlug": "fitone-shibuya-1500011",
+        "locationName": "FITONE SHIBUYA",
+        "brandName": "",
+        "hgyId": "HGY_6lR3pcwsQaSGSlsQTdrNrO1jc",
+        "address": "150-0011, Shibuya, 2-17-9 Higashi, Shibuya-ku",
+        "postalCode": "1500011",
+        "prefecture": "東京都",
+        "city": "渋谷区",
+        "latitude": 35.652353,
+        "longitude": 139.709135,
+        "officialUrl": "https://fitone-club.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_6okPO396AJbISj7LTMTlrkEPD",
+      "locationId": "23d0e430-6eda-44d8-aef6-f8a3aa99f06c",
+      "baseline": {
+        "locationId": "23d0e430-6eda-44d8-aef6-f8a3aa99f06c",
+        "locationSlug": "samifitness-1060047",
+        "locationName": "SamiFitness",
+        "brandName": "",
+        "hgyId": "HGY_6okPO396AJbISj7LTMTlrkEPD",
+        "address": "1060047, Tokyo, Minami Azabu 5-2-9",
+        "postalCode": "1060047",
+        "prefecture": "東京都",
+        "city": "港区",
+        "latitude": 35.655111,
+        "longitude": 139.724808,
+        "officialUrl": "https://samifitnesstokyo.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_7FDA3W6p88v6evTHGBhfHFrvP",
+      "locationId": "99abe458-52ae-44a4-8f1a-3f747ff9bfb8",
+      "baseline": {
+        "locationId": "99abe458-52ae-44a4-8f1a-3f747ff9bfb8",
+        "locationSlug": "luaana-club-1460082",
+        "locationName": "LUAANA CLUB 蒲田池上店",
+        "brandName": "",
+        "hgyId": "HGY_7FDA3W6p88v6evTHGBhfHFrvP",
+        "address": "1460082, Ota-ku, 7-10-10 Ikegami",
+        "postalCode": "1460082",
+        "prefecture": "東京都",
+        "city": "大田区",
+        "latitude": 35.5716,
+        "longitude": 139.701801,
+        "officialUrl": "https://www.luaanaclub.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_7MJZO3Hp7vJJplWi30g6yPwIZ",
+      "locationId": "78dc65f1-11fd-4223-9190-a94828ecd239",
+      "baseline": {
+        "locationId": "78dc65f1-11fd-4223-9190-a94828ecd239",
+        "locationSlug": "good-habit-daikanyama-1500033",
+        "locationName": "Good Habit daikanyama",
+        "brandName": "",
+        "hgyId": "HGY_7MJZO3Hp7vJJplWi30g6yPwIZ",
+        "address": "1500033, shibuyaku, 9-2 レ・ミストラルdaikanyamaB1F",
+        "postalCode": "1500033",
+        "prefecture": "東京都",
+        "city": "渋谷区",
+        "latitude": 35.650957,
+        "longitude": 139.703323,
+        "officialUrl": "https://g-habit.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_8sKmKHEiaR8tARb6zZUUbaYjU",
+      "locationId": "538692f3-a310-4325-938e-5f402bea3419",
+      "baseline": {
+        "locationId": "538692f3-a310-4325-938e-5f402bea3419",
+        "locationSlug": "hyrox-training-club-3590023",
+        "locationName": "ジムフィールド 所沢スタジオ",
+        "brandName": "",
+        "hgyId": "HGY_8sKmKHEiaR8tARb6zZUUbaYjU",
+        "address": "3590023, 所沢市, 東所沢和田３丁目３１−３",
+        "postalCode": "3590023",
+        "prefecture": "埼玉県",
+        "city": "所沢市",
+        "latitude": 35.797039,
+        "longitude": 139.507077,
+        "officialUrl": "https://www.gym-field.com/studio/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_9IKMUsTNBlBvTvkWFddMxqsEg",
+      "locationId": "e697d60d-1f95-4fb5-b28a-87b1f93c106d",
+      "baseline": {
+        "locationId": "e697d60d-1f95-4fb5-b28a-87b1f93c106d",
+        "locationSlug": "personalgym-vita-4440858",
+        "locationName": "Personalgym VITA",
+        "brandName": "",
+        "hgyId": "HGY_9IKMUsTNBlBvTvkWFddMxqsEg",
+        "address": "4440858, Okazaki-shi, 2F,2-7-16,kamimutsuna",
+        "postalCode": "4440858",
+        "prefecture": "愛知県",
+        "city": "岡崎市",
+        "latitude": 34.949992,
+        "longitude": 137.15449,
+        "officialUrl": "https://vita-e.jp/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_9poyQWuldcVuaHADNMHWTPRfQ",
+      "locationId": "44aba800-81de-4a6f-8f7f-8c5ba4beffda",
+      "baseline": {
+        "locationId": "44aba800-81de-4a6f-8f7f-8c5ba4beffda",
+        "locationSlug": "crossfit-machiya-1160002",
+        "locationName": "CrossFit Machiya",
+        "brandName": "",
+        "hgyId": "HGY_9poyQWuldcVuaHADNMHWTPRfQ",
+        "address": "116-0002, Arakawa City, 荒川区荒川6－6－1",
+        "postalCode": "1160002",
+        "prefecture": "東京都",
+        "city": "荒川区",
+        "latitude": 35.742707,
+        "longitude": 139.780151,
+        "officialUrl": "https://www.crossfitmachiya.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_A6L66KJGjc8HfLRFmuyJgBMyQ",
+      "locationId": "83a8de7f-36e4-4ece-bd31-a0e98b295ff8",
+      "baseline": {
+        "locationId": "83a8de7f-36e4-4ece-bd31-a0e98b295ff8",
+        "locationSlug": "beyond-4300924",
+        "locationName": "BEYOND 浜松店",
+        "brandName": "",
+        "hgyId": "HGY_A6L66KJGjc8HfLRFmuyJgBMyQ",
+        "address": "4300924, 静岡県浜松市, 中央区龍禅寺町７４−１ フジビル 101",
+        "postalCode": "4300924",
+        "prefecture": "静岡県",
+        "city": "浜松市中央区",
+        "latitude": 34.698081,
+        "longitude": 137.739427,
+        "officialUrl": "https://beyond-gym.com/gym/gym-hamamatsu/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_AoLBcMl9MBTosyMcyW5KxrTM4",
+      "locationId": "f6b82f46-09dc-4b5e-abe6-df477665d6fb",
+      "baseline": {
+        "locationId": "f6b82f46-09dc-4b5e-abe6-df477665d6fb",
+        "locationSlug": "hyrox-training-club-1810013",
+        "locationName": "オレンジセオリーフィットネス三鷹",
+        "brandName": "",
+        "hgyId": "HGY_AoLBcMl9MBTosyMcyW5KxrTM4",
+        "address": "181-0013, Mitaka, 2nd Ninotaka Bldg. 2F, 3-34-4 Shimorenjaku",
+        "postalCode": "1810013",
+        "prefecture": "東京都",
+        "city": "三鷹市",
+        "latitude": 35.700441,
+        "longitude": 139.560849,
+        "officialUrl": "https://www.orangetheoryfitness.co.jp/mitaka/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_B9sy6uIdHbgwEkUt5vKBAigMH",
+      "locationId": "419f2440-1a1a-4815-8c2e-de4b2a9f9b1a",
+      "baseline": {
+        "locationId": "419f2440-1a1a-4815-8c2e-de4b2a9f9b1a",
+        "locationSlug": "hyrox-training-club-1550032",
+        "locationName": "オレンジセオリーフィットネス下北沢",
+        "brandName": "",
+        "hgyId": "HGY_B9sy6uIdHbgwEkUt5vKBAigMH",
+        "address": "155-0032, Setagaya, No.R Shimokitazawa B1F, 5-31-8 Daizawa",
+        "postalCode": "1550032",
+        "prefecture": "東京都",
+        "city": "世田谷区",
+        "latitude": 35.658675,
+        "longitude": 139.667565,
+        "officialUrl": "https://www.orangetheoryfitness.co.jp/shimokitazawa/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_C0V7CK7K15SLUrMhBvyyO0phM",
+      "locationId": "6a648255-f646-4b01-b602-5898ef28ea5f",
+      "baseline": {
+        "locationId": "6a648255-f646-4b01-b602-5898ef28ea5f",
+        "locationSlug": "g-zone-park",
+        "locationName": "g-zone PARK",
+        "brandName": "",
+        "hgyId": "HGY_C0V7CK7K15SLUrMhBvyyO0phM",
+        "address": "615-0933, 京都府, 京都市右京区梅津後藤町1-3",
+        "postalCode": "6150933",
+        "prefecture": "京都府",
+        "city": "京都市右京区",
+        "latitude": 35.003257,
+        "longitude": 135.70205,
+        "officialUrl": "https://g-zone.co.jp/park/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_C71sb4HIOLDnsHEpGiA3caMOJ",
+      "locationId": "5177b64a-a927-4c95-b903-96d60a82bdd8",
+      "baseline": {
+        "locationId": "5177b64a-a927-4c95-b903-96d60a82bdd8",
+        "locationSlug": "element-1530042",
+        "locationName": "ELEMENT 池尻大橋店",
+        "brandName": "",
+        "hgyId": "HGY_C71sb4HIOLDnsHEpGiA3caMOJ",
+        "address": "153-0042, 東京都, 目黒区青葉台３丁目１２−７ モアリッシェル代官山青葉台 B1",
+        "postalCode": "1530042",
+        "prefecture": "東京都",
+        "city": "目黒区",
+        "latitude": 35.651451,
+        "longitude": 139.691122,
+        "officialUrl": "https://element-gym.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_c816ru6QeTv14At3O51pjK8au",
+      "locationId": "5326a371-18d2-4c51-9109-e59242521f16",
+      "baseline": {
+        "locationId": "5326a371-18d2-4c51-9109-e59242521f16",
+        "locationSlug": "takamatsu-crossfit",
+        "locationName": "Takamatsu CrossFit",
+        "brandName": "",
+        "hgyId": "HGY_c816ru6QeTv14At3O51pjK8au",
+        "address": "7618056, 高松市, 上天神町634",
+        "postalCode": "7618056",
+        "prefecture": "香川県",
+        "city": "高松市",
+        "latitude": 34.311179,
+        "longitude": 134.036378,
+        "officialUrl": "https://takamatsu-crossfit.jp/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_CckOFxMw5VG60QfRbUzlk3VMy",
+      "locationId": "4d3bd3ba-cb00-44be-bdd6-d9b901f73195",
+      "baseline": {
+        "locationId": "4d3bd3ba-cb00-44be-bdd6-d9b901f73195",
+        "locationSlug": "golds-gym-chiba-newtown",
+        "locationName": "千葉ニュータウン",
+        "brandName": "",
+        "hgyId": "HGY_CckOFxMw5VG60QfRbUzlk3VMy",
+        "address": "中央南1-8千葉ニュータウン駅前センタービル 3階",
+        "postalCode": "270-1340",
+        "prefecture": "千葉県",
+        "city": "印西市",
+        "latitude": 35.798595,
+        "longitude": 140.117126,
+        "officialUrl": "https://www.goldsgym.jp/shop/chiba-newtown/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-28T17:26:12.761+00:00",
+          "staleAt": "2026-11-26T17:26:12.761+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-28T17:26:12.761+00:00",
+          "staleAt": "2026-11-26T17:26:12.761+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_CKpn4DHneWfrqTUVaA7D5Whop",
+      "locationId": "53b51872-63cb-4bfd-aa25-861df7cf203b",
+      "baseline": {
+        "locationId": "53b51872-63cb-4bfd-aa25-861df7cf203b",
+        "locationSlug": "vamos-1500011",
+        "locationName": "VAMOS",
+        "brandName": "",
+        "hgyId": "HGY_CKpn4DHneWfrqTUVaA7D5Whop",
+        "address": "1500011, 3-20-2 KIビル, Tokyo Shibuya-ku Higashi",
+        "postalCode": "1500011",
+        "prefecture": "東京都",
+        "city": "渋谷区",
+        "latitude": 35.650262,
+        "longitude": 139.708981,
+        "officialUrl": "https://vamos-training.com/ja",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_Cl8QF5olON4Y0D7mho4iGg34L",
+      "locationId": "9d7ac2ff-be49-4219-bcde-75e3745df6a4",
+      "baseline": {
+        "locationId": "9d7ac2ff-be49-4219-bcde-75e3745df6a4",
+        "locationSlug": "crossfit-ashiya",
+        "locationName": "CrossFit Ashiya",
+        "brandName": "",
+        "hgyId": "HGY_Cl8QF5olON4Y0D7mho4iGg34L",
+        "address": "659-0013, Ashiya,HYOGO, 7-5 Iwazono-cho",
+        "postalCode": "6590013",
+        "prefecture": "兵庫県",
+        "city": "芦屋市",
+        "latitude": 34.741348,
+        "longitude": 135.31144,
+        "officialUrl": "https://crossfitashiya.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_Ct7U9fHhZ9namSPnoClvfxBCd",
+      "locationId": "e76ef25f-869c-4d13-922d-2dfb1eb52a6c",
+      "baseline": {
+        "locationId": "e76ef25f-869c-4d13-922d-2dfb1eb52a6c",
+        "locationSlug": "beyond-9900054",
+        "locationName": "BEYOND 山形店",
+        "brandName": "",
+        "hgyId": "HGY_Ct7U9fHhZ9namSPnoClvfxBCd",
+        "address": "9900054, 山形市, 六日町６－４０　スペースYOU１F",
+        "postalCode": "9900054",
+        "prefecture": "山形県",
+        "city": "山形市",
+        "latitude": 38.25964,
+        "longitude": 140.343873,
+        "officialUrl": "https://beyond-gym.com/gym/gym-yamagata/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_DnvhbwSSMXQWN6DL1AdCp966G",
+      "locationId": "1de9a4af-9fc4-495a-8628-467a4d240842",
+      "baseline": {
+        "locationId": "1de9a4af-9fc4-495a-8628-467a4d240842",
+        "locationSlug": "hyrox-training-club-6340008",
+        "locationName": "ゴールドジム 橿原奈良",
+        "brandName": "",
+        "hgyId": "HGY_DnvhbwSSMXQWN6DL1AdCp966G",
+        "address": "6340008, Toichicho, Kashihara-shi, 2F Twin Gate Kashihara,1222-1",
+        "postalCode": "6340008",
+        "prefecture": "奈良県",
+        "city": "橿原市",
+        "latitude": 34.529283,
+        "longitude": 135.796555,
+        "officialUrl": "https://www.goldsgym.jp/shop/kashihara-nara/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_DWTQ6FfFIG3fDJP1helxDpfmL",
+      "locationId": "b09c422a-428e-4895-bb77-84bbc316c294",
+      "baseline": {
+        "locationId": "b09c422a-428e-4895-bb77-84bbc316c294",
+        "locationSlug": "f45-training-hamamatsucho",
+        "locationName": "F45 Training Hamamatsucho",
+        "brandName": "",
+        "hgyId": "HGY_DWTQ6FfFIG3fDJP1helxDpfmL",
+        "address": "105-0013, Tokyo, Tokyo, Hamamatsucho 2-2-15 2F Minato-ku",
+        "postalCode": "1050013",
+        "prefecture": "東京都",
+        "city": "港区",
+        "latitude": 35.655228,
+        "longitude": 139.754847,
+        "officialUrl": "https://f45training.com/jp/studio/hamamatsucho/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_e0rqkrg7L4ataPZD4gGoOL0W9",
+      "locationId": "eae47de3-da8a-4f5e-8cdf-444bb413b90c",
+      "baseline": {
+        "locationId": "eae47de3-da8a-4f5e-8cdf-444bb413b90c",
+        "locationSlug": "ufc-gym-1580096",
+        "locationName": "UFC Gym 用賀",
+        "brandName": "",
+        "hgyId": "HGY_e0rqkrg7L4ataPZD4gGoOL0W9",
+        "address": "158-0096, Tokyo, Setagaya Tamagawadai 2-22-20",
+        "postalCode": "1580096",
+        "prefecture": "東京都",
+        "city": "世田谷区",
+        "latitude": 35.624863,
+        "longitude": 139.632577,
+        "officialUrl": "https://yoga.ufcgym.co.jp/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_e48JpyZiFH8V9aqp7zJ8ouQju",
+      "locationId": "49c4308c-8f8a-4d45-8e6f-d03cd28d987b",
+      "baseline": {
+        "locationId": "49c4308c-8f8a-4d45-8e6f-d03cd28d987b",
+        "locationSlug": "beequick-fitness-sanda",
+        "locationName": "Beequick Fitness　Sanda",
+        "brandName": "",
+        "hgyId": "HGY_e48JpyZiFH8V9aqp7zJ8ouQju",
+        "address": "669-1321, Hyogo-ken Sanda-shi, keyakidai 1-6-2",
+        "postalCode": "6691321",
+        "prefecture": "兵庫県",
+        "city": "三田市",
+        "latitude": 34.908318,
+        "longitude": 135.186581,
+        "officialUrl": "https://www.beequick.jp/location/sanda/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_Em6Ykdm6hSAiCWilyjc9Wdiqk",
+      "locationId": "484a51bb-c881-4fce-98aa-737a86a5bb8b",
+      "baseline": {
+        "locationId": "484a51bb-c881-4fce-98aa-737a86a5bb8b",
+        "locationSlug": "inspa-2210054",
+        "locationName": "株式会社INSPA",
+        "brandName": "",
+        "hgyId": "HGY_Em6Ykdm6hSAiCWilyjc9Wdiqk",
+        "address": "221-0054, 横浜市, 神奈川区山内町15-2",
+        "postalCode": "2210054",
+        "prefecture": "神奈川県",
+        "city": "横浜市神奈川区",
+        "latitude": 35.468791,
+        "longitude": 139.639223,
+        "officialUrl": "https://www.inspa.jp/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_f2kvOaab0cCRi8pkmmU0AHBis",
+      "locationId": "569aecf8-aa02-41da-b37a-7e2e20f160fb",
+      "baseline": {
+        "locationId": "569aecf8-aa02-41da-b37a-7e2e20f160fb",
+        "locationSlug": "golds-gym-13210",
+        "locationName": "浜松町東京",
+        "brandName": "",
+        "hgyId": "HGY_f2kvOaab0cCRi8pkmmU0AHBis",
+        "address": "海岸1-2-3汐留芝離宮ビルディング 2階",
+        "postalCode": "105-0022",
+        "prefecture": "東京都",
+        "city": "港区",
+        "latitude": 35.656849,
+        "longitude": 139.759186,
+        "officialUrl": "https://www.goldsgym.jp/shop/hamamatsucho-tokyo/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-28T17:26:12.761+00:00",
+          "staleAt": "2026-11-26T17:26:12.761+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-28T17:26:12.761+00:00",
+          "staleAt": "2026-11-26T17:26:12.761+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_fd08dzI687maGklD0PMhGHHZ7",
+      "locationId": "5cc12f35-0a51-43ad-8bc0-f15ccf4e8a12",
+      "baseline": {
+        "locationId": "5cc12f35-0a51-43ad-8bc0-f15ccf4e8a12",
+        "locationSlug": "hyrox-training-club-2030014",
+        "locationName": "オレンジセオリーフィットネス東久留米",
+        "brandName": "",
+        "hgyId": "HGY_fd08dzI687maGklD0PMhGHHZ7",
+        "address": "2030014, Higashikurume, 1-15-2F, HIgashi-honcho",
+        "postalCode": "2030014",
+        "prefecture": "東京都",
+        "city": "東久留米市",
+        "latitude": 35.762597,
+        "longitude": 139.533727,
+        "officialUrl": "https://www.orangetheoryfitness.co.jp/higashikurume/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_gdqY3Z5sigmQLLGmSGbjG26sR",
+      "locationId": "a6ad9646-4983-4a73-93db-89fcf2bf868c",
+      "baseline": {
+        "locationId": "a6ad9646-4983-4a73-93db-89fcf2bf868c",
+        "locationSlug": "stance-fitness-2nd",
+        "locationName": "STANCE FITNESS ２ND",
+        "brandName": "",
+        "hgyId": "HGY_gdqY3Z5sigmQLLGmSGbjG26sR",
+        "address": "6008387, 京 都 市, 下 京 区 高 辻 大 宮 町 1 0 3 大 宮 高 辻 ビ ル 2 階",
+        "postalCode": "6008387",
+        "prefecture": "京都府",
+        "city": "京都市下京区",
+        "latitude": 35.000119,
+        "longitude": 135.749141,
+        "officialUrl": "https://stance-design.jp/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_GjdVGIybcOjSedJ9IQ6fDsZPv",
+      "locationId": "7ad9455d-857d-4286-b223-2fb4317157b5",
+      "baseline": {
+        "locationId": "7ad9455d-857d-4286-b223-2fb4317157b5",
+        "locationSlug": "crossfit-kamuy-2200073",
+        "locationName": "CrossFit Kamuy",
+        "brandName": "",
+        "hgyId": "HGY_GjdVGIybcOjSedJ9IQ6fDsZPv",
+        "address": "220-0073, Yokohama, 2-11-9 Okano Nishiku",
+        "postalCode": "2200073",
+        "prefecture": "神奈川県",
+        "city": "横浜市西区",
+        "latitude": 35.459778,
+        "longitude": 139.611373,
+        "officialUrl": "https://crossfitkamuy.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_gp7GcAxbIZtxk5KpvoDwAOOcr",
+      "locationId": "e24cedfb-5333-4cd0-9164-1d764c3f6d73",
+      "baseline": {
+        "locationId": "e24cedfb-5333-4cd0-9164-1d764c3f6d73",
+        "locationSlug": "improve-kyoto",
+        "locationName": "Improve KYOTO",
+        "brandName": "",
+        "hgyId": "HGY_gp7GcAxbIZtxk5KpvoDwAOOcr",
+        "address": "6048221, 京都, B1F, 280 Tenjinyama-cho, Nishikikoji-dori Muromachi Nishi-iru, Nakagyo-ku",
+        "postalCode": "6048221",
+        "prefecture": "京都府",
+        "city": "京都市中京区",
+        "latitude": 35.005198,
+        "longitude": 135.757244,
+        "officialUrl": "https://improve-hyrox.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_GUa4TuelZVO6XiKTfVGi9MmkF",
+      "locationId": "e77b1201-a8d8-428c-910f-f48edbca71ba",
+      "baseline": {
+        "locationId": "e77b1201-a8d8-428c-910f-f48edbca71ba",
+        "locationSlug": "hyrox-training-club-1920083",
+        "locationName": "オレンジセオリーフィットネス 八王子オーパ",
+        "brandName": "",
+        "hgyId": "HGY_GUa4TuelZVO6XiKTfVGi9MmkF",
+        "address": "192-0083, Hachioji, Hachioji OPA 6F, 1-12 Asahi-cho",
+        "postalCode": "1920083",
+        "prefecture": "東京都",
+        "city": "八王子市",
+        "latitude": 35.655092,
+        "longitude": 139.338074,
+        "officialUrl": "https://www.orangetheoryfitness.co.jp/hachioji/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_Gytouu2Jl1EjSpgwMrT4tlmkc",
+      "locationId": "58746bc6-200d-49c5-a0ff-9e4601dbea86",
+      "baseline": {
+        "locationId": "58746bc6-200d-49c5-a0ff-9e4601dbea86",
+        "locationSlug": "hyrox-training-club-2270062",
+        "locationName": "オレンジセオリーフィットネス青葉台",
+        "brandName": "",
+        "hgyId": "HGY_Gytouu2Jl1EjSpgwMrT4tlmkc",
+        "address": "2270062, Yokohama, 2-8-20-2F, Aobadai, Aoba",
+        "postalCode": "2270062",
+        "prefecture": "神奈川県",
+        "city": "横浜市青葉区",
+        "latitude": 35.543626,
+        "longitude": 139.514958,
+        "officialUrl": "https://www.orangetheoryfitness.co.jp/aobadai/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_GyudKibCcLKI0LIwxnYTcv2Te",
+      "locationId": "0285b50c-5357-4a7b-8bc8-cfa799a991db",
+      "baseline": {
+        "locationId": "0285b50c-5357-4a7b-8bc8-cfa799a991db",
+        "locationSlug": "crossfit-rakuhoku",
+        "locationName": "CrossFit Rakuhoku",
+        "brandName": "",
+        "hgyId": "HGY_GyudKibCcLKI0LIwxnYTcv2Te",
+        "address": "606-8004, Kyoto, 7-1 Yamabanakawabatacho",
+        "postalCode": "6068004",
+        "prefecture": "京都府",
+        "city": "京都市左京区",
+        "latitude": 35.051104,
+        "longitude": 135.789877,
+        "officialUrl": "https://crossfitrakuhoku.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_h8B3zjgLhoVELa3YhExLIEuxq",
+      "locationId": "3c1747f5-b8e7-4d50-a31d-c05d31dd0edf",
+      "baseline": {
+        "locationId": "3c1747f5-b8e7-4d50-a31d-c05d31dd0edf",
+        "locationSlug": "hyrox-training-club-1940022",
+        "locationName": "オレンジセオリーフィットネス 町田",
+        "brandName": "",
+        "hgyId": "HGY_h8B3zjgLhoVELa3YhExLIEuxq",
+        "address": "194-0022, Machida-shi, Morino 1-19-20, Odakyu Bus Machida Bldg. B1F",
+        "postalCode": "1940022",
+        "prefecture": "東京都",
+        "city": "町田市",
+        "latitude": 35.544582,
+        "longitude": 139.44482,
+        "officialUrl": "https://www.orangetheoryfitness.co.jp/machida/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_HfEQpiP2Ha2HB3HYzCFuZJA7R",
+      "locationId": "d75c411f-2b58-476d-aa68-f7bde9000002",
+      "baseline": {
+        "locationId": "d75c411f-2b58-476d-aa68-f7bde9000002",
+        "locationSlug": "golds-gym-71221",
+        "locationName": "東陽町スーパーセンター",
+        "brandName": "",
+        "hgyId": "HGY_HfEQpiP2Ha2HB3HYzCFuZJA7R",
+        "address": "東陽2-2-20",
+        "postalCode": "135-0016",
+        "prefecture": "東京都",
+        "city": "江東区",
+        "latitude": 35.666416,
+        "longitude": 139.816544,
+        "officialUrl": "https://www.goldsgym.jp/shop/toyocho-super-center/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-28T17:26:12.761+00:00",
+          "staleAt": "2026-11-26T17:26:12.761+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-28T17:26:12.761+00:00",
+          "staleAt": "2026-11-26T17:26:12.761+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_hh2gFINyLgIbu8P1uFb9ChYf1",
+      "locationId": "4972bb69-ded7-4ed9-9f99-0898f099837c",
+      "baseline": {
+        "locationId": "4972bb69-ded7-4ed9-9f99-0898f099837c",
+        "locationSlug": "beequick-fitness-tateyama",
+        "locationName": "Beequick Fitness　Tateyama",
+        "brandName": "",
+        "hgyId": "HGY_hh2gFINyLgIbu8P1uFb9ChYf1",
+        "address": "294-0047, Chiba-ken Tateyama-shi, Yawata 545-1",
+        "postalCode": "2940047",
+        "prefecture": "千葉県",
+        "city": "館山市",
+        "latitude": 35.007358,
+        "longitude": 139.862697,
+        "officialUrl": "https://www.beequick.jp/location/tateyama/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_hh8OAkaxSb7jABGYdA8MH6mgA",
+      "locationId": "e1812ee4-c781-4a69-b582-6a6cb5365363",
+      "baseline": {
+        "locationId": "e1812ee4-c781-4a69-b582-6a6cb5365363",
+        "locationSlug": "hyrox-training-club-0630062",
+        "locationName": "エニタイムフィットネス 西町店",
+        "brandName": "",
+        "hgyId": "HGY_hh8OAkaxSb7jABGYdA8MH6mgA",
+        "address": "0630062, 札幌市, 西区西町南2-1-16",
+        "postalCode": "0630062",
+        "prefecture": "北海道",
+        "city": "札幌市西区",
+        "latitude": 43.07721,
+        "longitude": 141.29161,
+        "officialUrl": "https://www.anytimefitness.co.jp/nishimachi/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_HxEZO63b6wj0lpmQE74SHJiW7",
+      "locationId": "f12d2323-2ea1-4d8b-bbad-2060a8ab7901",
+      "baseline": {
+        "locationId": "f12d2323-2ea1-4d8b-bbad-2060a8ab7901",
+        "locationSlug": "hyrox-training-club-5610807",
+        "locationName": "ジムフィールド 豊中スタジオ",
+        "brandName": "",
+        "hgyId": "HGY_HxEZO63b6wj0lpmQE74SHJiW7",
+        "address": "5610807, 大阪府豊中市, 原田中1－9－7",
+        "postalCode": "5610807",
+        "prefecture": "大阪府",
+        "city": "豊中市",
+        "latitude": 34.771146,
+        "longitude": 135.458614,
+        "officialUrl": "https://www.gym-field.com/studio/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_i25m4SPcDFBD8fDB1UFmCNZvP",
+      "locationId": "4bb064be-730c-4f17-9849-12078fcea96b",
+      "baseline": {
+        "locationId": "4bb064be-730c-4f17-9849-12078fcea96b",
+        "locationSlug": "hyrox-training-club-2720021",
+        "locationName": "オレンジセオリーフィットネス本八幡",
+        "brandName": "",
+        "hgyId": "HGY_i25m4SPcDFBD8fDB1UFmCNZvP",
+        "address": "272-0021, Ichikawa-shi, 2-5-8-2F, Yawata",
+        "postalCode": "2720021",
+        "prefecture": "千葉県",
+        "city": "市川市",
+        "latitude": 35.722719,
+        "longitude": 139.926706,
+        "officialUrl": "https://www.orangetheoryfitness.co.jp/motoyawata/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_I5QXnm7FEYFTEAvXmWjgmeNA3",
+      "locationId": "1c832c50-8b01-4bb1-be45-df02d5ec09b2",
+      "baseline": {
+        "locationId": "1c832c50-8b01-4bb1-be45-df02d5ec09b2",
+        "locationSlug": "hyrox-training-club-1550033",
+        "locationName": "ハイアルチ 下北沢スタジオ",
+        "brandName": "",
+        "hgyId": "HGY_I5QXnm7FEYFTEAvXmWjgmeNA3",
+        "address": "1550033, Tokyo, 1F, TOKYU REIT Shimokitazawa square, 6-6-1 Daita, Setagaya-ku,",
+        "postalCode": "1550033",
+        "prefecture": "東京都",
+        "city": "世田谷区",
+        "latitude": 35.663408,
+        "longitude": 139.665329,
+        "officialUrl": "https://high-alti.jp/studio/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_i9WQU37U4iMwhDulqaXJLnA2v",
+      "locationId": "f1241ba8-53bb-4758-9e97-c81de16b6eeb",
+      "baseline": {
+        "locationId": "f1241ba8-53bb-4758-9e97-c81de16b6eeb",
+        "locationSlug": "crossfit-mitaka-1810013",
+        "locationName": "CrossFit Mitaka",
+        "brandName": "",
+        "hgyId": "HGY_i9WQU37U4iMwhDulqaXJLnA2v",
+        "address": "181-0013, Tokyo, B1F, Mitaka Center 2nd Building, 3-28-21 Shimorenjaku, Mitaka-shi",
+        "postalCode": "1810013",
+        "prefecture": "東京都",
+        "city": "三鷹市",
+        "latitude": 35.699812,
+        "longitude": 139.561257,
+        "officialUrl": "https://crossfitmitaka.tokyo/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_ilpB5BY0mpBU4wTEZgBbmetS7",
+      "locationId": "e831f0ec-e60d-4170-8531-1773a427c2ad",
+      "baseline": {
+        "locationId": "e831f0ec-e60d-4170-8531-1773a427c2ad",
+        "locationSlug": "crossfit-7918015",
+        "locationName": "CrossFit 松山",
+        "brandName": "",
+        "hgyId": "HGY_ilpB5BY0mpBU4wTEZgBbmetS7",
+        "address": "791-8015, 松山市, 中央1−4−5",
+        "postalCode": "7918015",
+        "prefecture": "愛媛県",
+        "city": "松山市",
+        "latitude": 33.85394,
+        "longitude": 132.754001,
+        "officialUrl": "https://www.crossfitmatsuyama.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_IXvBUmAfS03dK1N7KeulKnC6O",
+      "locationId": "ea35b1a8-7a73-4e88-a572-2ec932072502",
+      "baseline": {
+        "locationId": "ea35b1a8-7a73-4e88-a572-2ec932072502",
+        "locationSlug": "anytime-fitness-nagaokakyo",
+        "locationName": "ANYTIME FITNESS NAGAOKAKYO",
+        "brandName": "",
+        "hgyId": "HGY_IXvBUmAfS03dK1N7KeulKnC6O",
+        "address": "6170826, 長岡京市, 開田4-22-5",
+        "postalCode": "6170826",
+        "prefecture": "京都府",
+        "city": "長岡京市",
+        "latitude": 34.92222,
+        "longitude": 135.693586,
+        "officialUrl": "https://www.anytimefitness.co.jp/nagaokakyo/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_IyVQTdTdvlkUGVmcaAvVV5BHD",
+      "locationId": "7d7216d0-692e-45dd-ad3c-6c4980fdc50a",
+      "baseline": {
+        "locationId": "7d7216d0-692e-45dd-ad3c-6c4980fdc50a",
+        "locationSlug": "golds-gym-9999",
+        "locationName": "原宿ANNEX",
+        "brandName": "",
+        "hgyId": "HGY_IyVQTdTdvlkUGVmcaAvVV5BHD",
+        "address": "神宮前1-5-8神宮前タワービルディング B1F(フロントは1F)",
+        "postalCode": "150-0001",
+        "prefecture": "東京都",
+        "city": "渋谷区",
+        "latitude": 35.670582,
+        "longitude": 139.706863,
+        "officialUrl": "https://www.goldsgym.jp/shop/harajuku-annex-tokyo/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-28T17:26:12.761+00:00",
+          "staleAt": "2026-11-26T17:26:12.761+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-28T17:26:12.761+00:00",
+          "staleAt": "2026-11-26T17:26:12.761+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_j1Szv4JmxytARCgfm48f0Z4xS",
+      "locationId": "4a07f1c3-3666-4648-bedd-35c283912e26",
+      "baseline": {
+        "locationId": "4a07f1c3-3666-4648-bedd-35c283912e26",
+        "locationSlug": "htc-chikusa-human-performance-training-center-4600007",
+        "locationName": "HTC CHIKUSA– Human Performance Training Center –",
+        "brandName": "",
+        "hgyId": "HGY_j1Szv4JmxytARCgfm48f0Z4xS",
+        "address": "460-0007, Nagoya, 新栄３丁目６−３",
+        "postalCode": "4600007",
+        "prefecture": "愛知県",
+        "city": "名古屋市中区",
+        "latitude": 35.168637,
+        "longitude": 136.92729,
+        "officialUrl": "https://htc-chikusa.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_JCa2wmnnXSkHcguScx2Fg9XC8",
+      "locationId": "9f21962f-2f21-4c8b-97a8-c4779fd680bd",
+      "baseline": {
+        "locationId": "9f21962f-2f21-4c8b-97a8-c4779fd680bd",
+        "locationSlug": "crossfit-amagasaki-6600807",
+        "locationName": "CrossFit Amagasaki",
+        "brandName": "",
+        "hgyId": "HGY_JCa2wmnnXSkHcguScx2Fg9XC8",
+        "address": "6600807, Hyogo, Amagasaki, Nagasu nishidori 1-13-7",
+        "postalCode": "6600807",
+        "prefecture": "兵庫県",
+        "city": "尼崎市",
+        "latitude": 34.726954,
+        "longitude": 135.428571,
+        "officialUrl": "https://cf-amagasaki.jp/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_kCFMRp8Q0qOkn2iMEYikZq4Kg",
+      "locationId": "90693dc2-ca66-4e9d-bd76-d7ad80d95d58",
+      "baseline": {
+        "locationId": "90693dc2-ca66-4e9d-bd76-d7ad80d95d58",
+        "locationSlug": "crossfit-kumamoto",
+        "locationName": "CrossFit Kumamoto",
+        "brandName": "",
+        "hgyId": "HGY_kCFMRp8Q0qOkn2iMEYikZq4Kg",
+        "address": "8600822, Kumamoto, 331-1 Motoyamamachi Chuo-ku",
+        "postalCode": "8600822",
+        "prefecture": "熊本県",
+        "city": "熊本市中央区",
+        "latitude": 32.787743,
+        "longitude": 130.696407,
+        "officialUrl": "https://www.crossfitkumamoto.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_Kg433w73iQIbSdY97CXEbzUk9",
+      "locationId": "55b4e0d7-9708-4e12-aaea-54780ee852fa",
+      "baseline": {
+        "locationId": "55b4e0d7-9708-4e12-aaea-54780ee852fa",
+        "locationSlug": "crossfit-otoyo-strength",
+        "locationName": "CrossFit Otoyo Strength",
+        "brandName": "",
+        "hgyId": "HGY_Kg433w73iQIbSdY97CXEbzUk9",
+        "address": "7890166, Kochi, 317-1 Higashidoi, Otoyo-cho, Nagaoka-gun",
+        "postalCode": "7890166",
+        "prefecture": "高知県",
+        "city": "長岡郡大豊町",
+        "latitude": 33.793774,
+        "longitude": 133.757422,
+        "officialUrl": "https://www.otoyostrength.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_kk6NqoZrMoGBicxYBwVJafaE2",
+      "locationId": "d5e17f12-a158-4988-aa00-e6626225f8c0",
+      "baseline": {
+        "locationId": "d5e17f12-a158-4988-aa00-e6626225f8c0",
+        "locationSlug": "hyrox-training-club-1840004",
+        "locationName": "オレンジセオリーフィットネス武蔵小金井",
+        "brandName": "",
+        "hgyId": "HGY_kk6NqoZrMoGBicxYBwVJafaE2",
+        "address": "1840004, Koganei, 6-2-30-3F Honcho",
+        "postalCode": "1840004",
+        "prefecture": "東京都",
+        "city": "小金井市",
+        "latitude": 35.699168,
+        "longitude": 139.505492,
+        "officialUrl": "https://www.orangetheoryfitness.co.jp/musashikoganei/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_KXsKkigAHxENjfO8pM4ocl6FF",
+      "locationId": "81c17ac2-dc15-4a04-8cc8-da5587ccdcef",
+      "baseline": {
+        "locationId": "81c17ac2-dc15-4a04-8cc8-da5587ccdcef",
+        "locationSlug": "beequick-fitness-fuji-imaizumi",
+        "locationName": "Beequick Fitness　Fuji imaizumi",
+        "brandName": "",
+        "hgyId": "HGY_KXsKkigAHxENjfO8pM4ocl6FF",
+        "address": "417-0001, Fuji-shi, imaizumi3-5-1",
+        "postalCode": "4170001",
+        "prefecture": "静岡県",
+        "city": "富士市",
+        "latitude": 35.16583,
+        "longitude": 138.695893,
+        "officialUrl": "https://www.beequick.jp/location/fujiimaizumi/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_lO4q9FsvCxkbgiBXhBLDbHDI0",
+      "locationId": "4bd4cc55-6ee2-47d5-9cf8-cd109a1d241e",
+      "baseline": {
+        "locationId": "4bd4cc55-6ee2-47d5-9cf8-cd109a1d241e",
+        "locationSlug": "crossfit-takarazuka",
+        "locationName": "CrossFit Takarazuka",
+        "brandName": "",
+        "hgyId": "HGY_lO4q9FsvCxkbgiBXhBLDbHDI0",
+        "address": "665-0822, Takarazuka, 1-13-18 Akuranaka",
+        "postalCode": "6650822",
+        "prefecture": "兵庫県",
+        "city": "宝塚市",
+        "latitude": 34.803259,
+        "longitude": 135.371876,
+        "officialUrl": "https://crossfittakarazuka.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_LofMB67LwXKWbb4m2xQmqsqMD",
+      "locationId": "530bd4e0-6009-4c84-8c6d-f7ffe24ae79f",
+      "baseline": {
+        "locationId": "530bd4e0-6009-4c84-8c6d-f7ffe24ae79f",
+        "locationSlug": "hyrox-training-club-3300062",
+        "locationName": "オレンジセオリーフィットネス 浦和",
+        "brandName": "",
+        "hgyId": "HGY_LofMB67LwXKWbb4m2xQmqsqMD",
+        "address": "330-0062, saitama, nakamachi 1bankan 1F  urawaku nakachou 1-3-10",
+        "postalCode": "3300062",
+        "prefecture": "埼玉県",
+        "city": "さいたま市浦和区",
+        "latitude": 35.859823,
+        "longitude": 139.655008,
+        "officialUrl": "https://orangetheoryfitness.co.jp/urawa/index.html",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_LUMiZByOSjT9LQQgyPQdvMSCE",
+      "locationId": "cce2da1b-c43c-497c-8786-769f6f889173",
+      "baseline": {
+        "locationId": "cce2da1b-c43c-497c-8786-769f6f889173",
+        "locationSlug": "the-pickle-bang-theory-2720021",
+        "locationName": "THE PICKLE BANG THEORY",
+        "brandName": "",
+        "hgyId": "HGY_LUMiZByOSjT9LQQgyPQdvMSCE",
+        "address": "272-0021, Ichikawa, 八幡2-16-6 6F",
+        "postalCode": "2720021",
+        "prefecture": "千葉県",
+        "city": "市川市",
+        "latitude": 35.721523,
+        "longitude": 139.92674,
+        "officialUrl": "https://www.thepicklebang.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_mAUikrooxzoDevlGFVY7yXt3l",
+      "locationId": "867ece36-497f-4cbc-aae8-03e850e6514e",
+      "baseline": {
+        "locationId": "867ece36-497f-4cbc-aae8-03e850e6514e",
+        "locationSlug": "hyrox-training-club-3700001",
+        "locationName": "ゴールドジム 前橋インター",
+        "brandName": "",
+        "hgyId": "HGY_mAUikrooxzoDevlGFVY7yXt3l",
+        "address": "370-0001, Takasaki, Gunma, 44　Nakao-machi, Akamaru A Building, 1F",
+        "postalCode": "3700001",
+        "prefecture": "群馬県",
+        "city": "高崎市",
+        "latitude": 36.37503,
+        "longitude": 139.033695,
+        "officialUrl": "https://www.goldsgym.jp/shop/maebashi-inter/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_MBiqaWicnf0xZ4Ftz9b8aMRTE",
+      "locationId": "0b573034-d71b-4176-a3b3-82e9355d123e",
+      "baseline": {
+        "locationId": "0b573034-d71b-4176-a3b3-82e9355d123e",
+        "locationSlug": "hyrox-training-club-1060045",
+        "locationName": "オレンジセオリーフィットネス麻布十番",
+        "brandName": "",
+        "hgyId": "HGY_MBiqaWicnf0xZ4Ftz9b8aMRTE",
+        "address": "106-0045, Minato City, 1-7-5-B2 Azabujuban, Minato-ku",
+        "postalCode": "1060045",
+        "prefecture": "東京都",
+        "city": "港区",
+        "latitude": 35.65645,
+        "longitude": 139.734851,
+        "officialUrl": "https://www.orangetheoryfitness.co.jp/azabujuban/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_MFCsmHPD9dh968h6jJoJMVRcr",
+      "locationId": "1ab147a4-2828-4fa6-a7df-5094b20691ad",
+      "baseline": {
+        "locationId": "1ab147a4-2828-4fa6-a7df-5094b20691ad",
+        "locationSlug": "xtry",
+        "locationName": "ＸＴＲＹ",
+        "brandName": "",
+        "hgyId": "HGY_MFCsmHPD9dh968h6jJoJMVRcr",
+        "address": "7000973, 岡山市, 岡山県岡山市北区下中野377-1",
+        "postalCode": "7000973",
+        "prefecture": "岡山県",
+        "city": "岡山市北区",
+        "latitude": 34.638343,
+        "longitude": 133.905143,
+        "officialUrl": "https://www.xtry.jp/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_minG8KdzMB6B4YLlOLzHWcOKn",
+      "locationId": "8dcfa83e-06e6-44d9-b22c-a1685b7e88e3",
+      "baseline": {
+        "locationId": "8dcfa83e-06e6-44d9-b22c-a1685b7e88e3",
+        "locationSlug": "crossfit-matsumoto-3990036",
+        "locationName": "CrossFit Matsumoto",
+        "brandName": "",
+        "hgyId": "HGY_minG8KdzMB6B4YLlOLzHWcOKn",
+        "address": "3990036, matsumoto city, muraimachi minami 4-21-3 sinkou  building 1F west",
+        "postalCode": "3990036",
+        "prefecture": "長野県",
+        "city": "松本市",
+        "latitude": 36.171729,
+        "longitude": 137.959597,
+        "officialUrl": "https://crossfitmatsumoto.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_mkqpr1PrUO2WFjQgpVsFUSkMv",
+      "locationId": "73a4df85-88c1-4545-a74b-4fcf9a5ffaf8",
+      "baseline": {
+        "locationId": "73a4df85-88c1-4545-a74b-4fcf9a5ffaf8",
+        "locationSlug": "golds-gym-12131",
+        "locationName": "幕張ベイパークアリーナ",
+        "brandName": "",
+        "hgyId": "HGY_mkqpr1PrUO2WFjQgpVsFUSkMv",
+        "address": "若葉3-1-37幕張ベイパークウェルネスセンター",
+        "postalCode": "261-0014",
+        "prefecture": "千葉県",
+        "city": "千葉市美浜区",
+        "latitude": 35.649914,
+        "longitude": 140.049454,
+        "officialUrl": "https://www.goldsgym.jp/shop/makuhari-baypark-arena/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T15:27:31+00:00",
+          "staleAt": "2026-11-27T15:27:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T15:27:31+00:00",
+          "staleAt": "2026-11-27T15:27:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_n4xTGpLhdouLv9TzuLk2J1OoV",
+      "locationId": "295cc8bc-32d9-48f4-8b79-b2f18e85cd78",
+      "baseline": {
+        "locationId": "295cc8bc-32d9-48f4-8b79-b2f18e85cd78",
+        "locationSlug": "hyrox-training-club-2130001",
+        "locationName": "オレンジセオリーフィットネス溝の口",
+        "brandName": "",
+        "hgyId": "HGY_n4xTGpLhdouLv9TzuLk2J1OoV",
+        "address": "2130001, Kawasaki, 1-13-18-B1 Mizonokuchi, Takatsu",
+        "postalCode": "2130001",
+        "prefecture": "神奈川県",
+        "city": "川崎市高津区",
+        "latitude": 35.5997,
+        "longitude": 139.614626,
+        "officialUrl": "https://www.orangetheoryfitness.co.jp/mizonokuchi/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_NGStYUdZn1ur6ZXx2gNf1MPCo",
+      "locationId": "acd6dae7-fefc-497d-9ae2-dd308f2247db",
+      "baseline": {
+        "locationId": "acd6dae7-fefc-497d-9ae2-dd308f2247db",
+        "locationSlug": "ufc-gym-1670051",
+        "locationName": "UFC Gym 荻窪",
+        "brandName": "",
+        "hgyId": "HGY_NGStYUdZn1ur6ZXx2gNf1MPCo",
+        "address": "167-0051, 杉並区, 荻窪5-20-5 B1",
+        "postalCode": "1670051",
+        "prefecture": "東京都",
+        "city": "杉並区",
+        "latitude": 35.70258,
+        "longitude": 139.619952,
+        "officialUrl": "https://ogikubo.ufcgym.co.jp/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_QK799RP2OcY1gOAl2xwpkHa4b",
+      "locationId": "88875948-5f74-4b54-953e-d6d14b8253c4",
+      "baseline": {
+        "locationId": "88875948-5f74-4b54-953e-d6d14b8253c4",
+        "locationSlug": "muscle-gate-hotel-gym-boutique-powered-by-golds-gym",
+        "locationName": "MUSCLE GATE HOTEL GYM BOUTIQUE Powered by GOLD`S GYM",
+        "brandName": "",
+        "hgyId": "HGY_QK799RP2OcY1gOAl2xwpkHa4b",
+        "address": "542-0085, 大阪府大阪市, 中央区心斎橋筋2－5－15　クロスホテル大阪5F",
+        "postalCode": "5420085",
+        "prefecture": "大阪府",
+        "city": "大阪市中央区",
+        "latitude": 34.669918,
+        "longitude": 135.502052,
+        "officialUrl": "https://www.musclegate-hotelgymboutique.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_QPyi483gAfTjVXv2QoNn5d55m",
+      "locationId": "1e1dc6eb-ec16-4850-978a-ac3c513f55ab",
+      "baseline": {
+        "locationId": "1e1dc6eb-ec16-4850-978a-ac3c513f55ab",
+        "locationSlug": "golds-gym-13150",
+        "locationName": "原宿東京",
+        "brandName": "",
+        "hgyId": "HGY_QPyi483gAfTjVXv2QoNn5d55m",
+        "address": "神宮前6-31-17V28 4F・3F・B2F",
+        "postalCode": "150-0001",
+        "prefecture": "東京都",
+        "city": "渋谷区",
+        "latitude": 35.668793,
+        "longitude": 139.704422,
+        "officialUrl": "https://www.goldsgym.jp/shop/harajuku-tokyo/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-28T17:26:12.761+00:00",
+          "staleAt": "2026-11-26T17:26:12.761+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-28T17:26:12.761+00:00",
+          "staleAt": "2026-11-26T17:26:12.761+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_QT7VhrLDp4OIr5MJDDdEFDsGs",
+      "locationId": "0c231d29-3a21-49ae-968d-7d76e102d93a",
+      "baseline": {
+        "locationId": "0c231d29-3a21-49ae-968d-7d76e102d93a",
+        "locationSlug": "h-field-sports-performance-center",
+        "locationName": "H-Field Sports Performance Center",
+        "brandName": "",
+        "hgyId": "HGY_QT7VhrLDp4OIr5MJDDdEFDsGs",
+        "address": "980-0023, Sendai, 青葉区北目町2番40号",
+        "postalCode": "9800023",
+        "prefecture": "宮城県",
+        "city": "仙台市青葉区",
+        "latitude": 38.255138,
+        "longitude": 140.876301,
+        "officialUrl": "https://www.h-fieldsendai.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_sbFQoJaYts6eUUShzWUC6e8sv",
+      "locationId": "bb010542-dd04-4d87-b362-807fccc68fdf",
+      "baseline": {
+        "locationId": "bb010542-dd04-4d87-b362-807fccc68fdf",
+        "locationSlug": "beequick-fitness-kasugai-oshisawadai",
+        "locationName": "Beequick Fitness　Kasugai  oshisawadai",
+        "brandName": "",
+        "hgyId": "HGY_sbFQoJaYts6eUUShzWUC6e8sv",
+        "address": "487-0005, Aichi-ken Kasugai-shi, Oshisawadai 1-7-24",
+        "postalCode": "4870005",
+        "prefecture": "愛知県",
+        "city": "春日井市",
+        "latitude": 35.285802,
+        "longitude": 137.064606,
+        "officialUrl": "https://www.beequick.jp/location/kasugaioshizawadai/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_svy8leyzBW7DDaBLq57FWuNot",
+      "locationId": "7703522c-c819-4fd0-b655-03990a588803",
+      "baseline": {
+        "locationId": "7703522c-c819-4fd0-b655-03990a588803",
+        "locationSlug": "beyond-4500003",
+        "locationName": "BEYOND 名古屋駅前店",
+        "brandName": "",
+        "hgyId": "HGY_svy8leyzBW7DDaBLq57FWuNot",
+        "address": "450-0003, 名古屋市, 中村区名駅南1丁目18−11   1F",
+        "postalCode": "4500003",
+        "prefecture": "愛知県",
+        "city": "名古屋市中村区",
+        "latitude": 35.16709,
+        "longitude": 136.887643,
+        "officialUrl": "https://beyond-gym.com/gym/area/chubu/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_TG4052uDtmYS0I70ODdFi7704",
+      "locationId": "de035966-4bb2-48bc-ac30-05eab729031f",
+      "baseline": {
+        "locationId": "de035966-4bb2-48bc-ac30-05eab729031f",
+        "locationSlug": "crossfit-otsuka-1700004",
+        "locationName": "CrossFit Otsuka",
+        "brandName": "",
+        "hgyId": "HGY_TG4052uDtmYS0I70ODdFi7704",
+        "address": "1700004, Tokyo, 1-33-22 kitaotsuka,toshimaku",
+        "postalCode": "1700004",
+        "prefecture": "東京都",
+        "city": "豊島区",
+        "latitude": 35.733573,
+        "longitude": 139.730181,
+        "officialUrl": "https://crossfit-otsuka.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_TKMAq3PiVcrsYG5AUGSG5qZEN",
+      "locationId": "4f16d0f0-4b29-4769-b622-f093eb31f5ec",
+      "baseline": {
+        "locationId": "4f16d0f0-4b29-4769-b622-f093eb31f5ec",
+        "locationSlug": "crossfit-kofu-4000053",
+        "locationName": "CrossFit Kofu",
+        "brandName": "",
+        "hgyId": "HGY_TKMAq3PiVcrsYG5AUGSG5qZEN",
+        "address": "400-0053, Kofu-shi,, 1490-3 Osatocho",
+        "postalCode": "4000053",
+        "prefecture": "山梨県",
+        "city": "甲府市",
+        "latitude": 35.619074,
+        "longitude": 138.56081,
+        "officialUrl": "https://crossfitkofu.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_u1B3yXynkPyPxOuTQPXyjceFr",
+      "locationId": "4a0b9292-1283-49ac-a3b2-c7bd38133a31",
+      "baseline": {
+        "locationId": "4a0b9292-1283-49ac-a3b2-c7bd38133a31",
+        "locationSlug": "freeletics-goals-2310011",
+        "locationName": "Freeletics Goals",
+        "brandName": "",
+        "hgyId": "HGY_u1B3yXynkPyPxOuTQPXyjceFr",
+        "address": "231-0011, Yokohama, Kanagawa, SSKnot 1F  5-69 Otamachi Naka-ku",
+        "postalCode": "2310011",
+        "prefecture": "神奈川県",
+        "city": "横浜市中区",
+        "latitude": 35.448615,
+        "longitude": 139.635391,
+        "officialUrl": "https://www.freeleticsgoals.com/en/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_VNYgC17BsAJ3cLgavQTUPCgay",
+      "locationId": "42267408-cbb5-4c3f-9b5f-10a102271a27",
+      "baseline": {
+        "locationId": "42267408-cbb5-4c3f-9b5f-10a102271a27",
+        "locationSlug": "beequick-kyotango",
+        "locationName": "Beequick Kyotango",
+        "brandName": "",
+        "hgyId": "HGY_VNYgC17BsAJ3cLgavQTUPCgay",
+        "address": "627-0005, Kyoto-fu kyotango-shi, mineyamachoshinmachi 1981-1",
+        "postalCode": "6270005",
+        "prefecture": "京都府",
+        "city": "京丹後市",
+        "latitude": 35.613771,
+        "longitude": 135.098712,
+        "officialUrl": "https://www.beequick.jp/location/kyotango/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_vVcITNYTt6vBwAbMaLQj58wcw",
+      "locationId": "9641b1b8-0a38-420c-9f20-dfcc07fbbb83",
+      "baseline": {
+        "locationId": "9641b1b8-0a38-420c-9f20-dfcc07fbbb83",
+        "locationSlug": "a-plus-crossfit-takatsuki-5691121",
+        "locationName": "A Plus CrossFit Takatsuki",
+        "brandName": "",
+        "hgyId": "HGY_vVcITNYTt6vBwAbMaLQj58wcw",
+        "address": "5691121, Takatsuki, 1-15-22 Makamicho",
+        "postalCode": "5691121",
+        "prefecture": "大阪府",
+        "city": "高槻市",
+        "latitude": 34.854802,
+        "longitude": 135.611727,
+        "officialUrl": "https://apf-takatsuki.vercel.app/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_w0fsND7jBYlmRipHytS9TFkH8",
+      "locationId": "91a88fbd-d60c-4fb1-85e9-34351e01291a",
+      "baseline": {
+        "locationId": "91a88fbd-d60c-4fb1-85e9-34351e01291a",
+        "locationSlug": "crossfitokayama",
+        "locationName": "crossfitokayama",
+        "brandName": "",
+        "hgyId": "HGY_w0fsND7jBYlmRipHytS9TFkH8",
+        "address": "702-8011, Okayama-shi, Crossfitokayama 2978-8 Kori Minami-ku",
+        "postalCode": "7028011",
+        "prefecture": "岡山県",
+        "city": "岡山市南区",
+        "latitude": 34.584381,
+        "longitude": 133.956685,
+        "officialUrl": "https://www.crossfitokayama.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_w8GnFtzgPzHOTZfWMBGzdEtoC",
+      "locationId": "0470dd2d-e6db-4c77-aa29-5cd72b597a4c",
+      "baseline": {
+        "locationId": "0470dd2d-e6db-4c77-aa29-5cd72b597a4c",
+        "locationSlug": "nota-gym-6150851",
+        "locationName": "NOTA GYM 西京極店",
+        "brandName": "",
+        "hgyId": "HGY_w8GnFtzgPzHOTZfWMBGzdEtoC",
+        "address": "615-0851, 京都市, 京都市右京区西京極西池田町9番地4 コスミック西京極2階",
+        "postalCode": "6150851",
+        "prefecture": "京都府",
+        "city": "京都市右京区",
+        "latitude": 34.99257,
+        "longitude": 135.719565,
+        "officialUrl": "https://nota-gym.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_wKwr756BgwTwHLwcICNji4PJx",
+      "locationId": "6f81ff21-8cfa-452a-a42c-925c7448d971",
+      "baseline": {
+        "locationId": "6f81ff21-8cfa-452a-a42c-925c7448d971",
+        "locationSlug": "crossfit-hakata-shingu",
+        "locationName": "CrossFit Hakata Shingu",
+        "brandName": "",
+        "hgyId": "HGY_wKwr756BgwTwHLwcICNji4PJx",
+        "address": "8110101, Fukuoka, 1793-7 harugami  Oaza Shingumachi kasuyagun",
+        "postalCode": "8110101",
+        "prefecture": "福岡県",
+        "city": "糟屋郡新宮町",
+        "latitude": 33.695047,
+        "longitude": 130.450103,
+        "officialUrl": "https://www.crossfit-hakata-shingu.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T13:50:28+00:00",
+          "staleAt": "2026-11-27T13:50:28+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_wWrNDerG0IQoFDsAo4L7w3io2",
+      "locationId": "611fbcc9-2fa4-46cb-9963-e03c2a414ae3",
+      "baseline": {
+        "locationId": "611fbcc9-2fa4-46cb-9963-e03c2a414ae3",
+        "locationSlug": "meiji-park-1600013",
+        "locationName": "MEIJI PARK",
+        "brandName": "",
+        "hgyId": "HGY_wWrNDerG0IQoFDsAo4L7w3io2",
+        "address": "1600013, Tokyo, MEIJI PARK, 5-7 Kasumigaokamachi, Shinjuku City",
+        "postalCode": "1600013",
+        "prefecture": "東京都",
+        "city": "新宿区",
+        "latitude": 35.675207,
+        "longitude": 139.713666,
+        "officialUrl": "https://www.meiji-park.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_x72wxyNcqCoMCbZxzQkr7nHAk",
+      "locationId": "e84c2ea2-bc63-4788-b050-590cfefebe42",
+      "baseline": {
+        "locationId": "e84c2ea2-bc63-4788-b050-590cfefebe42",
+        "locationSlug": "golds-gym-12160",
+        "locationName": "浦安千葉",
+        "brandName": "",
+        "hgyId": "HGY_x72wxyNcqCoMCbZxzQkr7nHAk",
+        "address": "北栄1-13-25 トライアル西友パートII 5F",
+        "postalCode": "279-0002",
+        "prefecture": "千葉県",
+        "city": "浦安市",
+        "latitude": 35.66581,
+        "longitude": 139.893646,
+        "officialUrl": "https://www.goldsgym.jp/shop/urayasu-chiba/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-28T17:26:12.761+00:00",
+          "staleAt": "2026-11-26T17:26:12.761+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-28T17:26:12.761+00:00",
+          "staleAt": "2026-11-26T17:26:12.761+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_XotZqvZQHBEFn2JSD3GmfJOy8",
+      "locationId": "956ff109-25d1-4783-b67f-dbc40da7c0a5",
+      "baseline": {
+        "locationId": "956ff109-25d1-4783-b67f-dbc40da7c0a5",
+        "locationSlug": "hyex-1800002",
+        "locationName": "Hyex吉祥寺",
+        "brandName": "",
+        "hgyId": "HGY_XotZqvZQHBEFn2JSD3GmfJOy8",
+        "address": "1800002, 武蔵野市, 吉祥寺東町1−17−18 三角ビルB1",
+        "postalCode": "1800002",
+        "prefecture": "東京都",
+        "city": "武蔵野市",
+        "latitude": 35.705261,
+        "longitude": 139.584067,
+        "officialUrl": "https://hyex.jp/studio/lp/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_XPZszMzcdWvhZx9ZIXD5Qlcvg",
+      "locationId": "cd239ca3-1921-47d3-ba87-71925ec34616",
+      "baseline": {
+        "locationId": "cd239ca3-1921-47d3-ba87-71925ec34616",
+        "locationSlug": "port-tower-crossfit-6500003",
+        "locationName": "Port Tower CrossFit",
+        "brandName": "",
+        "hgyId": "HGY_XPZszMzcdWvhZx9ZIXD5Qlcvg",
+        "address": "650-0003, Kobe, 6-chōme-1 Warizukadōri, Chuo-Ku",
+        "postalCode": "6500003",
+        "prefecture": "兵庫県",
+        "city": "神戸市中央区",
+        "latitude": 34.703917,
+        "longitude": 135.208011,
+        "officialUrl": "https://www.porttowercrossfit.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_XsJSB4jNTUfR4otyZrmg22J81",
+      "locationId": "dbeed152-b421-4f15-acf8-8586a5a85aa7",
+      "baseline": {
+        "locationId": "dbeed152-b421-4f15-acf8-8586a5a85aa7",
+        "locationSlug": "truefitness-5640027",
+        "locationName": "TrueFitness 吹田",
+        "brandName": "",
+        "hgyId": "HGY_XsJSB4jNTUfR4otyZrmg22J81",
+        "address": "5640027, Suita-shi , Osaka, 2F, Suita SANKUSU No.2 Building, 2-101 Asahi-cho",
+        "postalCode": "5640027",
+        "prefecture": "大阪府",
+        "city": "吹田市",
+        "latitude": 34.763098,
+        "longitude": 135.525423,
+        "officialUrl": "https://true-f.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_Yvk64SmAD8pm5EDZ2m9rR02Cx",
+      "locationId": "87ee5b5a-431c-4eae-9c70-7a7bed0287de",
+      "baseline": {
+        "locationId": "87ee5b5a-431c-4eae-9c70-7a7bed0287de",
+        "locationSlug": "hyrox-training-club-1520035",
+        "locationName": "オレンジセオリーフィットネス自由が丘",
+        "brandName": "",
+        "hgyId": "HGY_Yvk64SmAD8pm5EDZ2m9rR02Cx",
+        "address": "1520035, Tokyo, 2-17-1-B1 Jiyugaoka, Meguro",
+        "postalCode": "1520035",
+        "prefecture": "東京都",
+        "city": "目黒区",
+        "latitude": 35.610216,
+        "longitude": 139.666993,
+        "officialUrl": "https://www.orangetheoryfitness.co.jp/jiyugaoka/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_YZfgVtrVZUDXC2kDU4ctStVOk",
+      "locationId": "08a40e56-5405-4b97-98ed-2bc16263c9df",
+      "baseline": {
+        "locationId": "08a40e56-5405-4b97-98ed-2bc16263c9df",
+        "locationSlug": "beequick-fitness-iga-ninjyanosato",
+        "locationName": "Beequick Fitness　Iga Ninjyanosato",
+        "brandName": "",
+        "hgyId": "HGY_YZfgVtrVZUDXC2kDU4ctStVOk",
+        "address": "518-0820, iga-shi, hiranonishimachi63",
+        "postalCode": "5180820",
+        "prefecture": "三重県",
+        "city": "伊賀市",
+        "latitude": 34.773136,
+        "longitude": 136.135962,
+        "officialUrl": "https://www.beequick.jp/location/iganinjanosato/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    },
+    {
+      "hgyId": "HGY_zCI5QN1QMpQrhFiHusfxjG91Z",
+      "locationId": "07dc7a48-d6d5-461e-ac50-87f1934d9aef",
+      "baseline": {
+        "locationId": "07dc7a48-d6d5-461e-ac50-87f1934d9aef",
+        "locationSlug": "kj-performance-gym-1420062",
+        "locationName": "KJ PERFORMANCE GYM",
+        "brandName": "",
+        "hgyId": "HGY_zCI5QN1QMpQrhFiHusfxjG91Z",
+        "address": "1420062, Shinagawa, Koyama 2-12-19",
+        "postalCode": "1420062",
+        "prefecture": "東京都",
+        "city": "品川区",
+        "latitude": 35.621279,
+        "longitude": 139.710273,
+        "officialUrl": "https://www.kjperformancegym.com/",
+        "discipline": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        },
+        "affiliation": {
+          "lastConfirmedAt": "2026-08-29T23:03:31+00:00",
+          "staleAt": "2026-11-27T23:03:31+00:00"
+        }
+      }
+    }
+  ]
+}

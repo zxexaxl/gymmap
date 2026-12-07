@@ -2,8 +2,6 @@ name: HYROX freshness monitor
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "17 2 * * 2"
 
 permissions:
   contents: read
