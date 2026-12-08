@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "sourceRun": 47749787573,
+  "sourceArtifactId": 16029692814,
+  "observedAt": "2026-12-07T04:32:20.258Z",
+  "baselineSha256": "504afde0d478d03de893634c137364fef3dc8636aaa58a45596e119543b7b035",
+  "status": "CANDIDATE_ONLY_NOT_APPROVED_FOR_WRITE",
+  "unchanged": [
+    {
+      "hgyId": "HGY_1kQTLdyeblDc6Nbt13qiH5oib",
+      "name": "RESTORE BASE"
+    },
+    {
+      "hgyId": "HGY_4GF2DeDJoIzNRU4jn9scAv65V",
+      "name": "CLUB 360"
+    },
+    {
+      "hgyId": "HGY_6lR3pcwsQaSGSlsQTdrNrO1jc",
+      "name": "FITONE SHIBUYA"
+    },
+    {
+      "hgyId": "HGY_6okPO396AJbISj7LTMTlrkEPD",
+      "name": "SamiFitness"
+    },
+    {
+      "hgyId": "HGY_7FDA3W6p88v6evTHGBhfHFrvP",
+      "name": "LUAANA CLUB 蒲田池上店"
+    },
+    {
+      "hgyId": "HGY_7MJZO3Hp7vJJplWi30g6yPwIZ",
+      "name": "Good Habit daikanyama"
+    },
+    {
+      "hgyId": "HGY_9IKMUsTNBlBvTvkWFddMxqsEg",
+      "name": "Personalgym VITA"
+    },
+    {
+      "hgyId": "HGY_9poyQWuldcVuaHADNMHWTPRfQ",
+      "name": "CrossFit Machiya"
+    },
+    {
+      "hgyId": "HGY_AoLBcMl9MBTosyMcyW5KxrTM4",
+      "name": "オレンジセオリーフィットネス三鷹"
+    },
+    {
+      "hgyId": "HGY_B9sy6uIdHbgwEkUt5vKBAigMH",
+      "name": "オレンジセオリーフィットネス下北沢"
+    },
+    {
+      "hgyId": "HGY_C0V7CK7K15SLUrMhBvyyO0phM",
+      "name": "g-zone PARK"
+    },
+    {
+      "hgyId": "HGY_c816ru6QeTv14At3O51pjK8au",
+      "name": "Takamatsu CrossFit"
+    },
+    {
+      "hgyId": "HGY_CKpn4DHneWfrqTUVaA7D5Whop",
+      "name": "VAMOS"
+    },
+    {
+      "hgyId": "HGY_Cl8QF5olON4Y0D7mho4iGg34L",
+      "name": "CrossFit Ashiya"
+    },
+    {
+      "hgyId": "HGY_Ct7U9fHhZ9namSPnoClvfxBCd",
+      "name": "BEYOND 山形店"
+    },
+    {
+      "hgyId": "HGY_DnvhbwSSMXQWN6DL1AdCp966G",
+      "name": "ゴールドジム 橿原奈良"
+    },
+    {
+      "hgyId": "HGY_DWTQ6FfFIG3fDJP1helxDpfmL",
+      "name": "F45 Training Hamamatsucho"
+    },
+    {
+      "hgyId": "HGY_e0rqkrg7L4ataPZD4gGoOL0W9",
+      "name": "UFC Gym 用賀"
+    },
+    {
+      "hgyId": "HGY_e48JpyZiFH8V9aqp7zJ8ouQju",
+      "name": "Beequick Fitness　Sanda"
+    },
+    {
+      "hgyId": "HGY_f2kvOaab0cCRi8pkmmU0AHBis",
+      "name": "浜松町東京"
+    },
+    {
+      "hgyId": "HGY_fd08dzI687maGklD0PMhGHHZ7",
+      "name": "オレンジセオリーフィットネス東久留米"
+    },
+    {
+      "hgyId": "HGY_gdqY3Z5sigmQLLGmSGbjG26sR",
+      "name": "STANCE FITNESS ２ND"
+    },
+    {
+      "hgyId": "HGY_GjdVGIybcOjSedJ9IQ6fDsZPv",
+      "name": "CrossFit Kamuy"
+    },
+    {
+      "hgyId": "HGY_gp7GcAxbIZtxk5KpvoDwAOOcr",
+      "name": "Improve KYOTO"
+    },
+    {
+      "hgyId": "HGY_GUa4TuelZVO6XiKTfVGi9MmkF",
+      "name": "オレンジセオリーフィットネス 八王子オーパ"
+    },
+    {
+      "hgyId": "HGY_Gytouu2Jl1EjSpgwMrT4tlmkc",
+      "name": "オレンジセオリーフィットネス青葉台"
+    },
+    {
+      "hgyId": "HGY_GyudKibCcLKI0LIwxnYTcv2Te",
+      "name": "CrossFit Rakuhoku"
+    },
+    {
+      "hgyId": "HGY_h8B3zjgLhoVELa3YhExLIEuxq",
+      "name": "オレンジセオリーフィットネス 町田"
+    },
+    {
+      "hgyId": "HGY_HfEQpiP2Ha2HB3HYzCFuZJA7R",
+      "name": "東陽町スーパーセンター"
+    },
+    {
+      "hgyId": "HGY_hh2gFINyLgIbu8P1uFb9ChYf1",
+      "name": "Beequick Fitness　Tateyama"
+    },
+    {
+      "hgyId": "HGY_hh8OAkaxSb7jABGYdA8MH6mgA",
+      "name": "エニタイムフィットネス 西町店"
+    },
+    {
+      "hgyId": "HGY_i25m4SPcDFBD8fDB1UFmCNZvP",
+      "name": "オレンジセオリーフィットネス本八幡"
+    },
+    {
+      "hgyId": "HGY_i9WQU37U4iMwhDulqaXJLnA2v",
+      "name": "CrossFit Mitaka"
+    },
+    {
+      "hgyId": "HGY_ilpB5BY0mpBU4wTEZgBbmetS7",
+      "name": "CrossFit 松山"
+    },
+    {
+      "hgyId": "HGY_IXvBUmAfS03dK1N7KeulKnC6O",
+      "name": "ANYTIME FITNESS NAGAOKAKYO"
+    },
+    {
+      "hgyId": "HGY_IyVQTdTdvlkUGVmcaAvVV5BHD",
+      "name": "原宿ANNEX"
+    },
+    {
+      "hgyId": "HGY_j1Szv4JmxytARCgfm48f0Z4xS",
+      "name": "HTC CHIKUSA– Human Performance Training Center –"
+    },
+    {
+      "hgyId": "HGY_JCa2wmnnXSkHcguScx2Fg9XC8",
+      "name": "CrossFit Amagasaki"
+    },
+    {
+      "hgyId": "HGY_kCFMRp8Q0qOkn2iMEYikZq4Kg",
+      "name": "CrossFit Kumamoto"
+    },
+    {
+      "hgyId": "HGY_Kg433w73iQIbSdY97CXEbzUk9",
+      "name": "CrossFit Otoyo Strength"
+    },
+    {
+      "hgyId": "HGY_kk6NqoZrMoGBicxYBwVJafaE2",
+      "name": "オレンジセオリーフィットネス武蔵小金井"
+    },
+    {
+      "hgyId": "HGY_KXsKkigAHxENjfO8pM4ocl6FF",
+      "name": "Beequick Fitness　Fuji imaizumi"
+    },
+    {
+      "hgyId": "HGY_lO4q9FsvCxkbgiBXhBLDbHDI0",
+      "name": "CrossFit Takarazuka"
+    },
+    {
+      "hgyId": "HGY_LUMiZByOSjT9LQQgyPQdvMSCE",
+      "name": "THE PICKLE BANG THEORY"
+    },
+    {
+      "hgyId": "HGY_mAUikrooxzoDevlGFVY7yXt3l",
+      "name": "ゴールドジム 前橋インター"
+    },
+    {
+      "hgyId": "HGY_MBiqaWicnf0xZ4Ftz9b8aMRTE",
+      "name": "オレンジセオリーフィットネス麻布十番"
+    },
+    {
+      "hgyId": "HGY_MFCsmHPD9dh968h6jJoJMVRcr",
+      "name": "ＸＴＲＹ"
+    },
+    {
+      "hgyId": "HGY_minG8KdzMB6B4YLlOLzHWcOKn",
+      "name": "CrossFit Matsumoto"
+    },
+    {
+      "hgyId": "HGY_mkqpr1PrUO2WFjQgpVsFUSkMv",
+      "name": "幕張ベイパークアリーナ"
+    },
+    {
+      "hgyId": "HGY_n4xTGpLhdouLv9TzuLk2J1OoV",
+      "name": "オレンジセオリーフィットネス溝の口"
+    },
+    {
+      "hgyId": "HGY_NGStYUdZn1ur6ZXx2gNf1MPCo",
+      "name": "UFC Gym 荻窪"
+    },
+    {
+      "hgyId": "HGY_QK799RP2OcY1gOAl2xwpkHa4b",
+      "name": "MUSCLE GATE HOTEL GYM BOUTIQUE Powered by GOLD`S GYM"
+    },
+    {
+      "hgyId": "HGY_QPyi483gAfTjVXv2QoNn5d55m",
+      "name": "原宿東京"
+    },
+    {
+      "hgyId": "HGY_QT7VhrLDp4OIr5MJDDdEFDsGs",
+      "name": "H-Field Sports Performance Center"
+    },
+    {
+      "hgyId": "HGY_sbFQoJaYts6eUUShzWUC6e8sv",
+      "name": "Beequick Fitness　Kasugai  oshisawadai"
+    },
+    {
+      "hgyId": "HGY_svy8leyzBW7DDaBLq57FWuNot",
+      "name": "BEYOND 名古屋駅前店"
+    },
+    {
+      "hgyId": "HGY_TG4052uDtmYS0I70ODdFi7704",
+      "name": "CrossFit Otsuka"
+    },
+    {
+      "hgyId": "HGY_TKMAq3PiVcrsYG5AUGSG5qZEN",
+      "name": "CrossFit Kofu"
+    },
+    {
+      "hgyId": "HGY_u1B3yXynkPyPxOuTQPXyjceFr",
+      "name": "Freeletics Goals"
+    },
+    {
+      "hgyId": "HGY_w0fsND7jBYlmRipHytS9TFkH8",
+      "name": "crossfitokayama"
+    },
+    {
+      "hgyId": "HGY_w8GnFtzgPzHOTZfWMBGzdEtoC",
+      "name": "NOTA GYM 西京極店"
+    },
+    {
+      "hgyId": "HGY_wKwr756BgwTwHLwcICNji4PJx",
+      "name": "CrossFit Hakata Shingu"
+    },
+    {
+      "hgyId": "HGY_wWrNDerG0IQoFDsAo4L7w3io2",
+      "name": "MEIJI PARK"
+    },
+    {
+      "hgyId": "HGY_x72wxyNcqCoMCbZxzQkr7nHAk",
+      "name": "浦安千葉"
+    },
+    {
+      "hgyId": "HGY_XPZszMzcdWvhZx9ZIXD5Qlcvg",
+      "name": "Port Tower CrossFit"
+    },
+    {
+      "hgyId": "HGY_XsJSB4jNTUfR4otyZrmg22J81",
+      "name": "TrueFitness 吹田"
+    },
+    {
+      "hgyId": "HGY_Yvk64SmAD8pm5EDZ2m9rR02Cx",
+      "name": "オレンジセオリーフィットネス自由が丘"
+    },
+    {
+      "hgyId": "HGY_YZfgVtrVZUDXC2kDU4ctStVOk",
+      "name": "Beequick Fitness　Iga Ninjyanosato"
+    },
+    {
+      "hgyId": "HGY_zCI5QN1QMpQrhFiHusfxjG91Z",
+      "name": "KJ PERFORMANCE GYM"
+    }
+  ],
+  "held": [
+    {
+      "hgyId": "HGY_0PfI4t6UgVADRV7RfgXX48PR8",
+      "name": "Yoshiyuki Hirano 善之 平野",
+      "changes": [
+        "REVIEW_REQUIRED_NAME",
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ]
+    },
+    {
+      "hgyId": "HGY_4wRU1wOwpCjXj6RwKZq46kVfA",
+      "name": "UBX 学芸大学",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ]
+    },
+    {
+      "hgyId": "HGY_8sKmKHEiaR8tARb6zZUUbaYjU",
+      "name": "ジムフィールド 所沢スタジオ",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ]
+    },
+    {
+      "hgyId": "HGY_A6L66KJGjc8HfLRFmuyJgBMyQ",
+      "name": "BEYOND 浜松店",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ]
+    },
+    {
+      "hgyId": "HGY_C71sb4HIOLDnsHEpGiA3caMOJ",
+      "name": "ELEMENT 池尻大橋店",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ]
+    },
+    {
+      "hgyId": "HGY_CckOFxMw5VG60QfRbUzlk3VMy",
+      "name": "千葉ニュータウン",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ]
+    },
+    {
+      "hgyId": "HGY_Em6Ykdm6hSAiCWilyjc9Wdiqk",
+      "name": "株式会社INSPA",
+      "changes": [
+        "REVIEW_REQUIRED_NAME"
+      ]
+    },
+    {
+      "hgyId": "HGY_HxEZO63b6wj0lpmQE74SHJiW7",
+      "name": "ジムフィールド 豊中スタジオ",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ]
+    },
+    {
+      "hgyId": "HGY_I5QXnm7FEYFTEAvXmWjgmeNA3",
+      "name": "ハイアルチ 下北沢スタジオ",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ]
+    },
+    {
+      "hgyId": "HGY_LofMB67LwXKWbb4m2xQmqsqMD",
+      "name": "オレンジセオリーフィットネス 浦和",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ]
+    },
+    {
+      "hgyId": "HGY_VNYgC17BsAJ3cLgavQTUPCgay",
+      "name": "Beequick Kyotango",
+      "changes": [
+        "POSSIBLE_RELOCATION",
+        "REVIEW_REQUIRED_ADDRESS",
+        "REVIEW_REQUIRED_COORDINATES"
+      ]
+    },
+    {
+      "hgyId": "HGY_vVcITNYTt6vBwAbMaLQj58wcw",
+      "name": "A Plus CrossFit Takatsuki",
+      "changes": [
+        "FACILITY_SOURCE_UNAVAILABLE"
+      ]
+    },
+    {
+      "hgyId": "HGY_XotZqvZQHBEFn2JSD3GmfJOy8",
+      "name": "Hyex吉祥寺",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ]
+    }
+  ]
+}

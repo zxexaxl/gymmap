@@ -1,0 +1,193 @@
+{
+  "status": "RESEARCH_ONLY_NOT_APPROVED",
+  "reviewDate": "2026-12-08",
+  "latestReadOnlyRun": 47930512699,
+  "latestObservationAt": "2026-12-07T22:08:25.008Z",
+  "baselinePublishedCount": 69,
+  "baselineEvidenceCount": 538,
+  "notes": "Web results include cached pages, not a fresh direct HTTP check; this is supplemental research, not a write packet. Reobserve, inspect actual current DB and all evidence dependencies, then obtain human approval. Never infer equipment or renew unrelated claims.",
+  "records": [
+    {
+      "hgyId": "HGY_0PfI4t6UgVADRV7RfgXX48PR8",
+      "name": "Yoshiyuki Hirano 善之 平野",
+      "changes": [
+        "REVIEW_REQUIRED_NAME",
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ],
+      "reviewStatus": "PRIORITY_CANDIDATE_NOT_APPROVED",
+      "facilityEvidenceUrls": [
+        "https://www.gym-field.com/studios/higashiosaka/"
+      ],
+      "reviewNotes": "Facility operator identifies East Osaka as certified; proposed display name ジムフィールド東大阪スタジオ; confirm exact address and brand association; keep slug/id.",
+      "finderUrl": "https://hyrox-training-finder.hyrox.com/gym/HGY_0PfI4t6UgVADRV7RfgXX48PR8"
+    },
+    {
+      "hgyId": "HGY_4wRU1wOwpCjXj6RwKZq46kVfA",
+      "name": "UBX 学芸大学",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ],
+      "reviewStatus": "PRIORITY_CANDIDATE_NOT_APPROVED",
+      "facilityEvidenceUrls": [
+        "https://promo.ubxtraining.co.jp/gym/gakugeidaigaku",
+        "https://prtimes.jp/main/html/rd/p/000000061.000135524.html"
+      ],
+      "reviewNotes": "Operator branch address 鷹番2-4-7 マンション鷹番BF; operator announcement confirms affiliate.",
+      "finderUrl": "https://hyrox-training-finder.hyrox.com/gym/HGY_4wRU1wOwpCjXj6RwKZq46kVfA"
+    },
+    {
+      "hgyId": "HGY_8sKmKHEiaR8tARb6zZUUbaYjU",
+      "name": "ジムフィールド 所沢スタジオ",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ],
+      "reviewStatus": "PRIORITY_CANDIDATE_NOT_APPROVED",
+      "facilityEvidenceUrls": [
+        "https://www.gym-field.com/access/"
+      ],
+      "reviewNotes": "Operator lists HYROX所沢 and 東所沢和田3丁目31-3; verify dedicated branch URL from Finder.",
+      "finderUrl": "https://hyrox-training-finder.hyrox.com/gym/HGY_8sKmKHEiaR8tARb6zZUUbaYjU"
+    },
+    {
+      "hgyId": "HGY_A6L66KJGjc8HfLRFmuyJgBMyQ",
+      "name": "BEYOND 浜松店",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ],
+      "reviewStatus": "PRIORITY_CANDIDATE_NOT_APPROVED",
+      "facilityEvidenceUrls": [
+        "https://beyond-gym.com/hyroxform/",
+        "https://beyond-gym.com/gym/gym-hamamatsu/"
+      ],
+      "reviewNotes": "Dedicated operator HYROX page identifies certified BEYOND浜松; prefer existing working branch URL if independently validated, do not substitute generic booking portal.",
+      "finderUrl": "https://hyrox-training-finder.hyrox.com/gym/HGY_A6L66KJGjc8HfLRFmuyJgBMyQ"
+    },
+    {
+      "hgyId": "HGY_C71sb4HIOLDnsHEpGiA3caMOJ",
+      "name": "ELEMENT 池尻大橋店",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ],
+      "reviewStatus": "PRIORITY_CANDIDATE_NOT_APPROVED",
+      "facilityEvidenceUrls": [
+        "https://element-gym.com/element-top/hyrox-tokyo/ikejiriohashi-hyrox/",
+        "https://element-gym.com/"
+      ],
+      "reviewNotes": "Branch affiliate page and operator address 青葉台3-12-7 B1; verify exact Finder URL versus display URL.",
+      "finderUrl": "https://hyrox-training-finder.hyrox.com/gym/HGY_C71sb4HIOLDnsHEpGiA3caMOJ"
+    },
+    {
+      "hgyId": "HGY_CckOFxMw5VG60QfRbUzlk3VMy",
+      "name": "千葉ニュータウン",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ],
+      "reviewStatus": "PRIORITY_CANDIDATE_NOT_APPROVED",
+      "facilityEvidenceUrls": [
+        "https://www.goldsgym.jp/shop/chiba-newtown/"
+      ],
+      "reviewNotes": "Operator branch page declares affiliation; keep verified official branch URL rather than campaign domain absent provenance.",
+      "finderUrl": "https://hyrox-training-finder.hyrox.com/gym/HGY_CckOFxMw5VG60QfRbUzlk3VMy"
+    },
+    {
+      "hgyId": "HGY_Em6Ykdm6hSAiCWilyjc9Wdiqk",
+      "name": "株式会社INSPA",
+      "changes": [
+        "REVIEW_REQUIRED_NAME"
+      ],
+      "reviewStatus": "PRIORITY_CANDIDATE_NOT_APPROVED",
+      "facilityEvidenceUrls": [
+        "https://www.inspa.jp/hyrox/",
+        "https://www.inspa.jp/price/"
+      ],
+      "reviewNotes": "Operator HYROX page and address 山内町15-2; proposed display name INSPA横浜; preserve identity/slug.",
+      "finderUrl": "https://hyrox-training-finder.hyrox.com/gym/HGY_Em6Ykdm6hSAiCWilyjc9Wdiqk"
+    },
+    {
+      "hgyId": "HGY_HxEZO63b6wj0lpmQE74SHJiW7",
+      "name": "ジムフィールド 豊中スタジオ",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ],
+      "reviewStatus": "PRIORITY_CANDIDATE_NOT_APPROVED",
+      "facilityEvidenceUrls": [
+        "https://www.gym-field.com/studios/toyonaka/"
+      ],
+      "reviewNotes": "Certified branch, address 原田中1丁目9-7.",
+      "finderUrl": "https://hyrox-training-finder.hyrox.com/gym/HGY_HxEZO63b6wj0lpmQE74SHJiW7"
+    },
+    {
+      "hgyId": "HGY_I5QXnm7FEYFTEAvXmWjgmeNA3",
+      "name": "ハイアルチ 下北沢スタジオ",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ],
+      "reviewStatus": "PRIORITY_CANDIDATE_NOT_APPROVED",
+      "facilityEvidenceUrls": [
+        "https://high-alti.jp/studio/shimokitazawa/",
+        "https://hyrox.high-alti.com/"
+      ],
+      "reviewNotes": "Operator branch HYROX information; dedicated program site corroborates; verify branch address.",
+      "finderUrl": "https://hyrox-training-finder.hyrox.com/gym/HGY_I5QXnm7FEYFTEAvXmWjgmeNA3"
+    },
+    {
+      "hgyId": "HGY_LofMB67LwXKWbb4m2xQmqsqMD",
+      "name": "オレンジセオリーフィットネス 浦和",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ],
+      "reviewStatus": "PRIORITY_CANDIDATE_NOT_APPROVED",
+      "facilityEvidenceUrls": [
+        "https://www.orangetheoryfitness.co.jp/hyrox/",
+        "https://www.orangetheoryfitness.co.jp/urawa/"
+      ],
+      "reviewNotes": "Operator HYROX recognized studios lists Urawa; address 仲町1-3-10; branch URL now www.",
+      "finderUrl": "https://hyrox-training-finder.hyrox.com/gym/HGY_LofMB67LwXKWbb4m2xQmqsqMD"
+    },
+    {
+      "hgyId": "HGY_VNYgC17BsAJ3cLgavQTUPCgay",
+      "name": "Beequick Kyotango",
+      "changes": [
+        "POSSIBLE_RELOCATION",
+        "REVIEW_REQUIRED_ADDRESS",
+        "REVIEW_REQUIRED_COORDINATES"
+      ],
+      "reviewStatus": "HOLD_EXTRA_VERIFICATION",
+      "facilityEvidenceUrls": [
+        "https://www.beequick.jp/location/kyotango/",
+        "https://www.beequick.jp/location/"
+      ],
+      "reviewNotes": "Operator directory address 峰山町新町1981-1 matches baseline. 1736m pin drift unresolved; verify facility building with independent official map, no coordinate mutation from Finder alone.",
+      "finderUrl": "https://hyrox-training-finder.hyrox.com/gym/HGY_VNYgC17BsAJ3cLgavQTUPCgay"
+    },
+    {
+      "hgyId": "HGY_vVcITNYTt6vBwAbMaLQj58wcw",
+      "name": "A Plus CrossFit Takatsuki",
+      "changes": [
+        "FACILITY_SOURCE_UNAVAILABLE"
+      ],
+      "reviewStatus": "HOLD_EXTRA_VERIFICATION",
+      "facilityEvidenceUrls": [
+        "https://apf-takatsuki.vercel.app/",
+        "https://crossfit.ap-f.org/",
+        "https://ap-f.org/"
+      ],
+      "reviewNotes": "Operator CrossFit site links exact historical URL; web index retrieves branch page with HYROX class and schedule. Live Actions still unable to retrieve URL; older operator homepage says Hommachi only. Retry live and reconcile conflicting source; do not infer removal.",
+      "finderUrl": "https://hyrox-training-finder.hyrox.com/gym/HGY_vVcITNYTt6vBwAbMaLQj58wcw"
+    },
+    {
+      "hgyId": "HGY_XotZqvZQHBEFn2JSD3GmfJOy8",
+      "name": "Hyex吉祥寺",
+      "changes": [
+        "REVIEW_REQUIRED_SOURCE_URL"
+      ],
+      "reviewStatus": "PRIORITY_CANDIDATE_NOT_APPROVED",
+      "facilityEvidenceUrls": [
+        "https://hyex.jp/studio/kichijoji/",
+        "https://hyex.jp/hyrox/"
+      ],
+      "reviewNotes": "Operator branch page confirms training and 吉祥寺東町1-17-18 三角ビルB1.",
+      "finderUrl": "https://hyrox-training-finder.hyrox.com/gym/HGY_XotZqvZQHBEFn2JSD3GmfJOy8"
+    }
+  ]
+}

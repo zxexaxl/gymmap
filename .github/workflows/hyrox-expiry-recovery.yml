@@ -1,0 +1,41 @@
+name: HYROX expiry recovery (read-only)
+on:
+  push:
+    branches: [fix/hyrox-expiry-recovery-20261207]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_PUBLIC_SUPABASE_URL: ${{ vars.NEXT_PUBLIC_SUPABASE_URL }}
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ vars.NEXT_PUBLIC_SUPABASE_ANON_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - uses: actions/download-artifact@v4
+        with:
+          name: hyrox-freshness-monitor-45394233453
+          run-id: 45394233453
+          github-token: ${{ github.token }}
+          path: .artifacts/hyrox-prior-monitor
+      - name: Reobserve historical 82 facilities (read-only)
+        run: npx tsx scripts/hyrox/recover-expired-baseline.ts .artifacts/hyrox-prior-monitor/hyrox-freshness-monitor-latest.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hyrox-expiry-recovery-${{ github.run_id }}
+          path: .artifacts/hyrox-expiry-recovery/
+          if-no-files-found: warn
+          retention-days: 30

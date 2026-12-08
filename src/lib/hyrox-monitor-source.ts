@@ -374,9 +374,14 @@ export async function runLiveHyroxMonitor(args: {
   checkedAt: string;
   requestOptions?: MonitorRequestOptions;
   equivalences?: MonitorAuthorityEquivalence[];
+  // Explicit operator recovery only. Historical records must never be published directly.
+  historicalBaselines?: HyroxMonitorBaseline[];
 }): Promise<HyroxMonitorRun> {
   const startedAt = Date.now();
-  const baselines = await loadPublishedHyroxBaselines(args);
+  const baselines = args.historicalBaselines ?? await loadPublishedHyroxBaselines(args);
+  if (baselines.length === 0) {
+    throw new Error("HYROX baseline is empty; investigate expiry or publication failure. Do not treat this as a healthy monitor run.");
+  }
   const options = args.requestOptions ?? {};
   const concurrency = options.concurrency ?? 5;
   const stats: RequestStats = { finderHealth: 0, finderDetail: 0, facility: 0, retries: 0 };

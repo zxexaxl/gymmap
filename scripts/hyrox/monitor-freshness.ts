@@ -2,7 +2,9 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { loadEnvConfig } from "@next/env";
 import { buildMonitorRun, buildReconfirmationCandidate, summarizeMonitorRun, type FacilityObservation, type FinderObservation, type HyroxMonitorBaseline, type MonitorAuthorityEquivalence } from "../../src/lib/hyrox-monitor";
-import { runLiveHyroxMonitor } from "../../src/lib/hyrox-monitor-source";
+import { runLiveHyroxMonitor, loadPublishedHyroxBaselines } from "../../src/lib/hyrox-monitor-source";
+import { readHistoricalHyroxBaselines } from "../../src/lib/hyrox-expiry-recovery";
+import { combineHyroxInventory } from "../../src/lib/hyrox-monitor-inventory";
 
 type Fixture = {
   baselines: HyroxMonitorBaseline[];
@@ -32,6 +34,15 @@ async function main(): Promise<void> {
   if (!fixturePath && (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY)) {
     throw new Error("NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY are required");
   }
+  const inventory = fixturePath ? null : await (async () => {
+    const saved = JSON.parse(await fs.readFile("data/hyrox/official-monitor-inventory.json", "utf8"));
+    const historical = readHistoricalHyroxBaselines(saved, 82);
+    const published = await loadPublishedHyroxBaselines({
+      supabaseUrl: process.env.NEXT_PUBLIC_SUPABASE_URL ?? "",
+      supabaseAnonKey: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "",
+    });
+    return combineHyroxInventory(historical, published);
+  })();
   const run = fixturePath
     ? await (async () => {
       const fixture = JSON.parse(await fs.readFile(path.resolve(fixturePath), "utf8")) as Fixture;
@@ -49,11 +60,12 @@ async function main(): Promise<void> {
       supabaseAnonKey: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "",
       checkedAt,
       equivalences,
+      historicalBaselines: inventory?.baselines,
     });
   await fs.mkdir(outputDirectory, { recursive: true });
   const json = `${JSON.stringify(run, null, 2)}\n`;
   const queue = `${JSON.stringify({ schemaVersion: 1, checkedAt, records: run.reviewQueue }, null, 2)}\n`;
-  const markdown = `${summarizeMonitorRun(run)}\n`;
+  const markdown = `${summarizeMonitorRun(run)}\n` + (inventory ? `\n## Durable inventory cross-check\nMissing from current public baseline (historical timestamps only): ${inventory.missing.length}\n${inventory.missing.join(", ")}\nNew public identities needing inventory enrollment: ${inventory.unenrolled.length}\n${inventory.unenrolled.join(", ")}\n` : "");
   const reconfirmationCandidate = `${JSON.stringify(buildReconfirmationCandidate(run), null, 2)}\n`;
   await Promise.all([
     fs.writeFile(path.join(outputDirectory, "hyrox-freshness-monitor-latest.json"), json),
@@ -63,6 +75,7 @@ async function main(): Promise<void> {
   ]);
   process.stdout.write(markdown);
   if (run.runIssues.length > 0) process.exitCode = 1;
+  else if (process.argv.includes("--ci") && inventory && (inventory.missing.length || inventory.unenrolled.length)) process.exitCode = 2;
   else if (process.argv.includes("--ci") && run.records.some((record) => ["HIGH", "CRITICAL"].includes(record.severity))) {
     process.exitCode = 2;
   }
